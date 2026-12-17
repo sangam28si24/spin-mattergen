@@ -1,0 +1,40 @@
+# Fine-tune mattergen_base into the spin-augmented model.
+# Override any value on the command line (Hydra/OmegaConf dotlist syntax), e.g.
+#   python finetune_spin.py train.max_epochs=300 model.lr_spin=1e-4 output_dir=outputs/run_b
+
+pretrained:
+  model_dir: null          # folder holding config.yaml + checkpoints/last.ckpt of mattergen_base.
+                           # null -> download microsoft/mattergen 'mattergen_base' from Hugging Face.
+  name: mattergen_base     # used only when model_dir is null
+  load_epoch: last
+
+data:
+  cache_dir: datasets/cache/altermagnets   # output of data_pipeline/04_build_mattergen_cache.py
+  z2_spin_flip: true                       # 50% global spin-flip augmentation (train split only)
+  num_workers: {train: 0, val: 0, test: 0}
+
+model:
+  lr_spin: 3.0e-4          # new layers: spin_emb, out_spin
+  lr_backbone: 5.0e-5      # pretrained mattergen_base weights (low -> no catastrophic forgetting)
+  weight_decay: 0.0
+  warmup_fraction: 0.05    # linear warmup over 5% of all steps, then cosine decay
+  min_lr_ratio: 0.01
+  lambda_spin: 1.0         # weight of the spin D3PM loss
+  lambda_comp: 0.25        # weight of the sublattice spin-compensation regulariser
+
+train:
+  batch_size: 32           # 32 or 64
+  max_epochs: 200          # spec: 150-300 epochs on ~750 structures
+  accelerator: auto        # gpu / cpu / auto
+  devices: 1
+  strategy: auto           # multi-GPU: ddp_find_unused_parameters_true
+  precision: 32
+  gradient_clip_val: 0.5
+  log_every_n_steps: 10
+  check_val_every_n_epoch: 1
+  seed: 42
+  logger: csv              # csv | wandb | none
+  wandb_project: spin-mattergen
+  resume_from: null        # path to a .ckpt of a previous run of THIS script to resume
+
+output_dir: outputs/spin_finetune/run_001   # will contain config.yaml and checkpoints/last.ckpt
