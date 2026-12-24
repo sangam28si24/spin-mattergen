@@ -1,0 +1,137 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -3.17045   3.17045   6.01165
+   3.17045  -3.17045   6.01165
+   3.17045   3.17045  -6.01165
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   7.49956   7.49956   7.49956 129.98318 129.98318  73.43366
+Centering: P
+Number of atoms in unit cell:
+    8
+Type of each atom:
+2*Fe Ga Ag 4*Te 
+         Position                     Magnetic moment        
+    1 Fe  0.75000  0.25000  0.50000   -2.556  2.555 0.000  
+    2 Fe  0.25000  0.75000  0.50000    2.557 -2.557  0.000  
+    3 Ga  0.50000  0.50000  0.00000    0.000  0.000  0.000  
+    4 Ag  0.00000  0.00000  0.00000   0.000 0.000 0.000  
+    5 Te  0.37840  0.37840  0.49260    0.000  0.000  0.000  
+    6 Te  0.88580  0.88580  0.50740    0.000  0.000  0.000  
+    7 Te  0.11420  0.62160  0.00000    0.000  0.000  0.000  
+    8 Te  0.62160  0.11420  0.00000    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 42.221  Fm'm2'                     
+Origin at    0.00000   0.00000   0.00000
+Vectors a,b,c:
+   1.00000  -1.00000   0.00000
+   1.00000   1.00000   2.00000
+  -1.00000  -1.00000   0.00000
+Values of a,b,c,alpha,beta,gamma:
+   8.96739   8.96739  12.02330  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position b (Fe1), z = -0.25000, mx = -3.05656, my = -0.00030
+    1   0.75000   0.75000   0.75000     1.00000    -3.05656  -0.00030   0.00000
+    2   0.25000   0.25000   0.25000     1.00000     3.05656  -0.00030   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00095, MAX magmoment shift = 0.00095
+Wyckoff position a (Ga1), z =  0.50000, my =  0.00120
+    3   0.50000   0.50000   0.50000     1.00000     0.00000   0.00120   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position a (Ag1), z = -0.00000, my = -0.00239
+    4   0.00000   0.00000   1.00000     1.00000     0.00000  -0.00239   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00100, MAX magmoment shift = 0.00100
+Wyckoff position c (Te1), y =  0.24630, z = -0.13210, my =  0.00000, mz =  0.00000
+    5   0.50000   0.24630   0.36790     1.00000     0.00000   0.00000   0.00000
+    6   0.50000   0.75370   0.36790     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position d (Te2), x =  0.24630, z =  0.13210, my =  0.00000
+    7   0.24630   0.50000   0.63210     1.00000     0.00000   0.00000   0.00000
+    8   0.75370   0.50000   0.63210     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     8.9673867777
+_cell_length_b     8.9673867777
+_cell_length_c     12.0233000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       966.8419542369
+
+_space_group_magn.number_BNS "42.221"
+_space_group_magn.name_UNI "Fm'm2'"
+_space_group_magn.name_BNS "Fm'm2'"
+_space_group_magn.number_OG "42.3.311"
+_space_group_magn.name_OG "Fm'm2'"
+_space_group_magn.point_group_number_Litvin "7.3.22"
+_space_group_magn.point_group_name_UNI "m'm2'"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 x,-y,z,+1 
+3 -x,-y,z,-1 
+4 -x,y,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x,y+1/2,z+1/2,+1 
+3 x+1/2,y,z+1/2,+1 
+4 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+Fe    
+Ga    
+Ag    
+Te    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Fe1 Fe   8 b  0.2500000000  0.2500000000  0.7499999926  1.0000000000 0,0,Dz  
+Ga1 Ga   4 a  0.0000000000  0.0000000000  0.4999999926  1.0000000000 0,0,Dz  
+Ag1 Ag   4 a  0.0000000000  0.0000000000 -0.0000000074  1.0000000000 0,0,Dz  
+Te1 Te   8 c  0.0000000000  0.2462999969  0.8678999767  1.0000000000 0,Dy,Dz 
+Te2 Te   8 d  0.2462999857  0.0000000000  0.1320999749  1.0000000000 Dx,0,Dz 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1         -3.0565625057     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

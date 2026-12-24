@@ -1,0 +1,123 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   1.68300  -2.91500   0.00000
+   1.68300   2.91500   0.00000
+   0.00000   0.00000  22.30000
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   3.36596   3.36596  22.30000  90.00000  90.00000 119.99929
+Centering: P
+Number of atoms in unit cell:
+    6
+Type of each atom:
+4*S 2*V 
+        Position                     Magnetic moment        
+    1 S  0.66500  0.33500  0.06306    0.000 0.000  0.000  
+    2 S  0.33500  0.66500  0.56306   0.000  0.000 0.000  
+    3 S  0.66500  0.33500  0.43694   0.000  0.000  0.000  
+    4 S  0.33500  0.66500  0.93694    0.000 0.000 0.000  
+    5 V  0.00000  0.00000  0.00000   -0.624  0.624  0.000  
+    6 V  0.00000  0.00000  0.50000    0.624 -0.624  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 63.462  Cm'c'm                     
+Origin at   -0.00000   0.00000   0.50000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   3.36600   5.83000  22.30000  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position f (S1), y =  0.33500, z = -0.43694, my = -0.08227, mz =  0.00000
+    1   0.50000   0.83500   0.56306     1.00000     0.00000  -0.08227   0.00000
+    4   0.50000   0.16500   0.43694     1.00000     0.00000  -0.08227   0.00000
+    2   0.50000   0.16500   0.06306     1.00000     0.00000   0.08227   0.00000
+    3   0.50000   0.83500   0.93694     1.00000     0.00000   0.08227   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00166, MAX magmoment shift = 0.00166
+Wyckoff position a (V1), my = -1.08080, mz =  0.00000
+    6   0.00000   0.00000   0.00000     1.00000     0.00000  -1.08080   0.00000
+    5   0.00000   0.00000   0.50000     1.00000     0.00000   1.08080   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     3.3660000000
+_cell_length_b     5.8300000000
+_cell_length_c     22.3000000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       437.6102940000
+
+_space_group_magn.number_BNS "63.462"
+_space_group_magn.name_UNI "Cm'c'm"
+_space_group_magn.name_BNS "Cm'c'm"
+_space_group_magn.number_OG "63.6.516"
+_space_group_magn.name_OG "Cm'c'm"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,z+1/2,+1 
+3 -x,-y,-z,+1 
+4 x,y,-z+1/2,+1 
+5 x,-y,-z,-1 
+6 -x,y,-z+1/2,-1 
+7 -x,y,z,-1 
+8 x,-y,z+1/2,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+S     
+V     
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+S1 S   8 f  0.0000000000  0.3350000008  0.5630599819  1.0000000000 0,Dy,Dz 
+V1 V   4 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0   
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+V1           0.0000000000    -1.0807958563     0.0000000000 0,My,0
+
+# end of cif

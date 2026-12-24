@@ -1,0 +1,80 @@
+data_anyt.am-1-33_CrInO3
+_chemical_formula_structural  'CrInO3'
+_chemical_formula_sum         'Cr4 In4 O12'
+
+_cell_length_a    5.35385000
+_cell_length_b    7.54840000
+_cell_length_c    5.16030000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      208.543211
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Cr1      Cr    0.00000000  0.00000000  0.50000000  1.0000
+Cr2      Cr    0.50000000  0.50000000  0.00000000  1.0000
+Cr3      Cr    0.00000000  0.50000000  0.50000000  1.0000
+Cr4      Cr    0.50000000  0.00000000  0.00000000  1.0000
+In1      In    0.06150000  0.25000000  0.98400000  1.0000
+In2      In    0.56150000  0.25000000  0.51600000  1.0000
+In3      In    0.93850000  0.75000000  0.01600000  1.0000
+In4      In    0.43850000  0.75000000  0.48400000  1.0000
+O1       O     0.44100000  0.25000000  0.12390000  1.0000
+O2       O     0.94100000  0.25000000  0.37610000  1.0000
+O3       O     0.55900000  0.75000000  0.87610000  1.0000
+O4       O     0.05900000  0.75000000  0.62390000  1.0000
+O5       O     0.30830000  0.06670000  0.68950000  1.0000
+O6       O     0.80830000  0.43330000  0.81050000  1.0000
+O7       O     0.69170000  0.56670000  0.31050000  1.0000
+O8       O     0.19170000  0.93330000  0.18950000  1.0000
+O9       O     0.69170000  0.93330000  0.31050000  1.0000
+O10      O     0.19170000  0.56670000  0.18950000  1.0000
+O11      O     0.30830000  0.43330000  0.68950000  1.0000
+O12      O     0.80830000  0.06670000  0.81050000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Cr1        0.000000   0.000000   2.883000 mx,my,mz
+Cr2        0.000000   0.000000  -2.882000 mx,my,mz
+Cr3        0.000000   0.000000   2.883000 mx,my,mz
+Cr4        0.000000   0.000000  -2.883000 mx,my,mz
+In1        0.000000   0.000000   0.005000 mx,my,mz
+In2        0.000000   0.000000  -0.004000 mx,my,mz
+In3        0.000000   0.000000   0.005000 mx,my,mz
+In4        0.000000   0.000000  -0.004000 mx,my,mz
+O1         0.000000   0.000000   0.026000 mx,my,mz
+O2         0.000000   0.000000  -0.026000 mx,my,mz
+O3         0.000000   0.000000   0.026000 mx,my,mz
+O4         0.000000   0.000000  -0.026000 mx,my,mz
+O5         0.000000   0.000000  -0.001000 mx,my,mz
+O6         0.000000   0.000000   0.001000 mx,my,mz
+O7         0.000000   0.000000  -0.002000 mx,my,mz
+O8         0.000000   0.000000   0.001000 mx,my,mz
+O9         0.000000   0.000000  -0.001000 mx,my,mz
+O10        0.000000   0.000000   0.001000 mx,my,mz
+O11        0.000000   0.000000  -0.002000 mx,my,mz
+O12        0.000000   0.000000   0.001000 mx,my,mz

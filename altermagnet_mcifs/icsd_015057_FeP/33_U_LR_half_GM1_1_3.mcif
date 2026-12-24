@@ -1,0 +1,123 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   5.19300   0.00000   0.00000
+   0.00000   5.79200   0.00000
+   0.00000   0.00000   3.09900
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   5.19300   5.79200   3.09900  90.00000  90.00000  90.00000
+Centering: P
+Number of atoms in unit cell:
+    8
+Type of each atom:
+4*P 4*Fe 
+         Position                     Magnetic moment        
+    1 P   0.19120  0.56840  0.29600    0.000  0.000  0.000  
+    2 P   0.80880  0.43160  0.79600   0.000  0.000  0.000  
+    3 P   0.69120  0.93160  0.29600   0.000  0.000  0.000  
+    4 P   0.30880  0.06840  0.79600    0.000  0.000  0.000  
+    5 Fe  0.00200  0.20040  0.25000    1.343 0.000 0.000  
+    6 Fe  0.99800  0.79960  0.75000   -1.345  0.000  0.000  
+    7 Fe  0.50200  0.29960  0.25000   -1.348 0.000  0.000  
+    8 Fe  0.49800  0.70040  0.75000    1.346  0.000 0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 33.144  Pna2_1.1                   
+Origin at    0.50000   0.50000   0.00000
+Vectors a,b,c:
+   1.00000   0.00000   0.00000
+   0.00000   1.00000   0.00000
+  -0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   5.19300   5.79200   3.09900  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position a (P1), x = -0.30880, y =  0.06840, z =  0.29600, mx =  0.00675, my =  0.00000, mz =  0.00000
+    1   0.69120   0.06840   0.29600     1.00000     0.00675   0.00000   0.00000
+    2   0.30880   0.93160   0.79600     1.00000    -0.00675   0.00000   0.00000
+    4   0.80880   0.56840   0.79600     1.00000     0.00675   0.00000   0.00000
+    3   0.19120   0.43160   0.29600     1.00000    -0.00675   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00228, MAX magmoment shift = 0.00275
+Wyckoff position a (Fe1), x = -0.49800, y = -0.29960, z =  0.25000, mx =  1.34550, my = -0.00300, mz = -0.00050
+    5   0.50200   0.70040   0.25000     1.00000     1.34550  -0.00300  -0.00050
+    6   0.49800   0.29960   0.75000     1.00000    -1.34550   0.00300  -0.00050
+    8   0.99800   0.20040   0.75000     1.00000     1.34550   0.00300   0.00050
+    7   0.00200   0.79960   0.25000     1.00000    -1.34550  -0.00300   0.00050
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00224, MAX magmoment shift = 0.00308
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     5.1930000000
+_cell_length_b     5.7920000000
+_cell_length_c     3.0990000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       93.2112757440
+
+_space_group_magn.number_BNS "33.144"
+_space_group_magn.name_UNI "Pna2_1.1"
+_space_group_magn.name_BNS "Pna2_1"
+_space_group_magn.number_OG "33.1.226"
+_space_group_magn.name_OG "Pna2_1"
+_space_group_magn.point_group_number_Litvin "7.1.20"
+_space_group_magn.point_group_name_UNI "mm2.1"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,z+1/2,+1 
+3 -x+1/2,y+1/2,z+1/2,+1 
+4 x+1/2,-y+1/2,z,+1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+
+loop_
+_atom_type_symbol
+P     
+Fe    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+P1  P    4 a  0.6912000067  0.0684000049  0.2960000038  1.0000000000 Dx,Dy,Dz 
+Fe1 Fe   4 a  0.5019999956  0.7003999949  0.2500000000  1.0000000000 Dx,Dy,Dz 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1          1.3455000000     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

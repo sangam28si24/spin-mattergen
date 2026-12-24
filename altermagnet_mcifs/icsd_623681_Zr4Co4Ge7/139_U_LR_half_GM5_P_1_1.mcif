@@ -1,0 +1,202 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -6.60000   6.60000   2.61500
+   6.60000  -6.60000   2.61500
+   6.60000   6.60000  -2.61500
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   9.69321   9.69321   9.69321  94.17364  94.17364 148.69805
+Centering: P
+Number of atoms in unit cell:
+   30
+Type of each atom:
+8*Co 14*Ge 8*Zr 
+         Position                     Magnetic moment        
+    1 Co  0.89800  0.39800  0.79600    0.342  0.344  0.686  
+    2 Co  0.60200  0.10200  0.20400    0.344  0.342  0.686  
+    3 Co  0.10200  0.60200  0.20400    0.345  0.343  0.684  
+    4 Co  0.39800  0.89800  0.79600    0.343  0.345  0.684  
+    5 Co  0.39800  0.60200  0.50000   -0.325 -0.325 -0.673  
+    6 Co  0.10200  0.89800  0.50000   -0.347 -0.347 -0.668  
+    7 Co  0.60200  0.39800  0.50000   -0.321 -0.321 -0.671  
+    8 Co  0.89800  0.10200  0.50000   -0.347 -0.347 -0.668  
+    9 Ge  0.50000  0.09300  0.59300    0.000  0.000  0.000  
+   10 Ge  0.50000  0.90700  0.40700    0.000  0.000  0.000  
+   11 Ge  0.09300  0.50000  0.59300    0.000  0.000  0.000  
+   12 Ge  0.90700  0.50000  0.40700    0.000  0.000  0.000  
+   13 Ge  0.25000  0.25000  0.00000    0.000  0.000  0.000  
+   14 Ge  0.75000  0.75000  0.00000    0.000  0.000  0.000  
+   15 Ge  0.29300  0.29300  0.58600    0.000  0.000  0.000  
+   16 Ge  0.70700  0.70700  0.41400    0.000  0.000  0.000  
+   17 Ge  0.29300  0.70700  0.00000   0.000 0.000 0.000  
+   18 Ge  0.70700  0.29300  0.00000   0.000 0.000 0.000  
+   19 Ge  0.00000  0.29200  0.29200    0.000  0.000  0.000  
+   20 Ge  0.00000  0.70800  0.70800    0.000  0.000  0.000  
+   21 Ge  0.29200  0.00000  0.29200    0.000  0.000  0.000  
+   22 Ge  0.70800  0.00000  0.70800    0.000  0.000  0.000  
+   23 Zr  0.13900  0.13900  0.27800   0.000 0.000 0.000  
+   24 Zr  0.86100  0.86100  0.72200   0.000 0.000 0.000  
+   25 Zr  0.13900  0.86100  0.00000    0.000  0.000  0.000  
+   26 Zr  0.86100  0.13900  0.00000    0.000  0.000  0.000  
+   27 Zr  0.50000  0.30400  0.80400    0.000  0.000  0.000  
+   28 Zr  0.50000  0.69600  0.19600    0.000  0.000  0.000  
+   29 Zr  0.30400  0.50000  0.80400   0.000 0.000  0.000  
+   30 Zr  0.69600  0.50000  0.19600    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 69.524  Fm'm'm                     
+Origin at    0.00000   0.00000   0.00000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   1.00000   1.00000   2.00000
+Values of a,b,c,alpha,beta,gamma:
+   5.23000  18.66762  18.66762  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position j (Co1), z = -0.10200, mz =  0.65960
+    1   0.75000   0.75000   0.89800     1.00000     0.00000   0.00000   0.65960
+    3   0.25000   0.25000   0.10200     1.00000     0.00000   0.00000   0.65960
+    2   0.75000   0.75000   0.60200     1.00000     0.00000   0.00000   0.65960
+    4   0.25000   0.25000   0.39800     1.00000     0.00000   0.00000   0.65960
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00228, MAX magmoment shift = 0.00241
+Wyckoff position k (Co2), y =  0.10200, mx =  0.00701, mz = -0.64516
+    5   0.25000   0.10200   0.25000     1.00000     0.00701   0.00000  -0.64516
+    7   0.75000   0.89800   0.75000     1.00000     0.00701   0.00000  -0.64516
+    6   0.25000   0.39800   0.25000     1.00000    -0.00701   0.00000  -0.64516
+    8   0.75000   0.60200   0.75000     1.00000    -0.00701   0.00000  -0.64516
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00212, MAX magmoment shift = 0.00300
+Wyckoff position m (Ge1), y =  0.29650, z = -0.20350, my =  0.00000, mz =  0.00000
+    9   0.50000   0.29650   0.29650     1.00000     0.00000   0.00000   0.00000
+   10   0.50000   0.70350   0.70350     1.00000     0.00000   0.00000   0.00000
+   11   0.50000   0.70350   0.29650     1.00000     0.00000   0.00000   0.00000
+   12   0.50000   0.29650   0.70350     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position g (Ge2), x =  0.25000, mz =  0.00000
+   13   0.25000   0.50000   0.50000     1.00000     0.00000   0.00000   0.00000
+   14   0.75000   0.50000   0.50000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position i (Ge3), z =  0.29300, mz =  0.01733
+   15   0.50000   0.50000   0.29300     1.00000     0.00000   0.00000   0.01733
+   16   0.50000   0.50000   0.70700     1.00000     0.00000   0.00000   0.01733
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position h (Ge4), y = -0.29300, mz = -0.01733
+   17   0.50000   0.70700   0.50000     1.00000     0.00000   0.00000  -0.01733
+   18   0.50000   0.29300   0.50000     1.00000     0.00000   0.00000  -0.01733
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position m (Ge5), y = -0.35400, z = -0.35400, my =  0.00000, mz =  0.00000
+   19  -0.00000   0.14600   0.14600     1.00000     0.00000   0.00000   0.00000
+   20  -0.00000   0.35400   0.35400     1.00000     0.00000   0.00000   0.00000
+   21   0.50000   0.35400   0.14600     1.00000     0.00000   0.00000   0.00000
+   22   0.50000   0.14600   0.35400     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position i (Zr1), z =  0.13900, mz = -0.07318
+   23   0.50000   0.50000   0.13900     1.00000     0.00000   0.00000  -0.07318
+   24   0.50000   0.50000   0.86100     1.00000     0.00000   0.00000  -0.07318
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position h (Zr2), y = -0.13900, mz =  0.07848
+   25   0.50000   0.86100   0.50000     1.00000     0.00000   0.00000   0.07848
+   26   0.50000   0.13900   0.50000     1.00000     0.00000   0.00000   0.07848
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00092, MAX magmoment shift = 0.00118
+Wyckoff position m (Zr3), y =  0.40200, z = -0.09800, my = -0.00048, mz =  0.00096
+   27   0.50000   0.40200   0.40200     1.00000     0.00000  -0.00048   0.00096
+   28   0.50000   0.59800   0.59800     1.00000     0.00000  -0.00048   0.00096
+   29   0.50000   0.59800   0.40200     1.00000    -0.00000   0.00048   0.00096
+   30   0.50000   0.40200   0.59800     1.00000     0.00000   0.00048   0.00096
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00120, MAX magmoment shift = 0.00143
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     5.2300000000
+_cell_length_b     18.6676190233
+_cell_length_c     18.6676190233
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       1822.5504000000
+
+_space_group_magn.number_BNS "69.524"
+_space_group_magn.name_UNI "Fm'm'm"
+_space_group_magn.name_BNS "Fm'm'm"
+_space_group_magn.number_OG "69.4.608"
+_space_group_magn.name_OG "Fm'm'm"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,z,+1 
+3 -x,-y,-z,+1 
+4 x,y,-z,+1 
+5 x,-y,-z,-1 
+6 -x,y,-z,-1 
+7 -x,y,z,-1 
+8 x,-y,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x,y+1/2,z+1/2,+1 
+3 x+1/2,y,z+1/2,+1 
+4 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+Co    
+Ge    
+Zr    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Co1 Co  16 j  0.2500000000  0.2500000000  0.8980000019  1.0000000000 0,0,Dz  
+Co2 Co  16 k  0.2500000000  0.1019999981  0.2500000000  1.0000000000 0,Dy,0  
+Ge1 Ge  16 m  0.0000000000  0.2964999993  0.7964999825  1.0000000000 0,Dy,Dz 
+Ge2 Ge   8 g  0.2500000000  0.0000000000  0.0000000000  1.0000000000 Dx,0,0  
+Ge3 Ge   8 i  0.0000000000  0.0000000000  0.2929999978  1.0000000000 0,0,Dz  
+Ge4 Ge   8 h  0.0000000000  0.7070000023  0.0000000000  1.0000000000 0,Dy,0  
+Ge5 Ge  16 m  0.0000000000  0.6459999978  0.6459999978  1.0000000000 0,Dy,Dz 
+Zr1 Zr   8 i  0.0000000000  0.0000000000  0.1389999985  1.0000000000 0,0,Dz  
+Zr2 Zr   8 h  0.0000000000  0.8610000014  0.0000000000  1.0000000000 0,Dy,0  
+Zr3 Zr  16 m  0.0000000000  0.4020000026 -0.0979999900  1.0000000000 0,Dy,Dz 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Co1          0.0000000000     0.0000000000     0.6596022114 0,0,Mz
+Co2          0.0000000000     0.0000000000    -0.6451583673 0,0,Mz
+
+# end of cif

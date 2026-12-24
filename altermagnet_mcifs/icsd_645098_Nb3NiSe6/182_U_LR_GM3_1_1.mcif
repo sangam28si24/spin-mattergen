@@ -1,0 +1,164 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   5.98600   0.00000   0.00000
+  -2.99300   5.18403   0.00000
+   0.00000   0.00000  12.41300
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   5.98600   5.98600  12.41300  90.00000  90.00000 120.00000
+Centering: P
+Number of atoms in unit cell:
+   20
+Type of each atom:
+2*Ni 12*Se 6*Nb 
+         Position                     Magnetic moment        
+    1 Ni  0.33333  0.66667  0.25000    0.000  0.000  1.235  
+    2 Ni  0.66667  0.33333  0.75000    0.000  0.000 -1.234  
+    3 Se  0.33200  0.00100  0.13100    0.000  0.000  0.000  
+    4 Se  0.99900  0.33100  0.13100   0.000  0.000  0.000  
+    5 Se  0.66900  0.66800  0.13100   0.000  0.000  0.000  
+    6 Se  0.66800  0.99900  0.63100    0.000  0.000 0.000  
+    7 Se  0.00100  0.66900  0.63100   0.000  0.000 0.000  
+    8 Se  0.33100  0.33200  0.63100   0.000  0.000 0.000  
+    9 Se  0.00100  0.33200  0.86900    0.000  0.000 0.000  
+   10 Se  0.33100  0.99900  0.86900    0.000  0.000 0.000  
+   11 Se  0.66800  0.66900  0.86900    0.000  0.000 0.000  
+   12 Se  0.99900  0.66800  0.36900    0.000  0.000  0.000  
+   13 Se  0.66900  0.00100  0.36900    0.000  0.000  0.000  
+   14 Se  0.33200  0.33100  0.36900    0.000  0.000  0.000  
+   15 Nb  0.33333  0.66667  0.50600    0.000  0.000  0.000  
+   16 Nb  0.66667  0.33333  0.00600    0.000  0.000 0.000  
+   17 Nb  0.66667  0.33333  0.49400    0.000  0.000 0.000  
+   18 Nb  0.33333  0.66667  0.99400    0.000  0.000  0.000  
+   19 Nb  0.00000  0.00000  0.00000   0.000 0.000  0.000  
+   20 Nb  0.00000  0.00000  0.50000    0.000  0.000 0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 182.182 P6_3'22'                   
+Origin at    0.00000   0.00000   0.50000
+Vectors a,b,c:
+   1.00000   0.00000   0.00000
+   0.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   5.98600   5.98600  12.41300  90.00000  90.00000 120.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position d (Ni1), mz =  1.23450
+    1   0.33333   0.66667   0.75000     1.00000     0.00000   0.00000   1.23450
+    2   0.66667   0.33333   0.25000     1.00000     0.00000   0.00000  -1.23450
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00050, MAX magmoment shift = 0.00050
+Wyckoff position i (Se1), x =  0.33200, y =  0.00100, z = -0.36900, mx =  0.00033, my =  0.00017, mz =  0.02358
+    3   0.33200   0.00100   0.63100     1.00000     0.00033   0.00017   0.02358
+   11   0.66800   0.66900   0.36900     1.00000    -0.00033  -0.00017  -0.02358
+    5   0.66900   0.66800   0.63100     1.00000    -0.00017  -0.00033   0.02358
+    4   0.99900   0.33100   0.63100     1.00000    -0.00017   0.00017   0.02358
+    9   0.00100   0.33200   0.36900     1.00000     0.00017   0.00033  -0.02358
+   10   0.33100   0.99900   0.36900     1.00000     0.00017  -0.00017  -0.02358
+    6   0.66800   0.99900   0.13100     1.00000     0.00033   0.00017  -0.02358
+   13   0.66900   0.00100   0.86900     1.00000     0.00017  -0.00017   0.02358
+   12   0.99900   0.66800   0.86900     1.00000     0.00017   0.00033   0.02358
+    7   0.00100   0.66900   0.13100     1.00000    -0.00017   0.00017  -0.02358
+    8   0.33100   0.33200   0.13100     1.00000    -0.00017  -0.00033  -0.02358
+   14   0.33200   0.33100   0.86900     1.00000    -0.00033  -0.00017   0.02358
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00173, MAX magmoment shift = 0.00357
+Wyckoff position f (Nb1), z =  0.00600, mz =  0.01675
+   15   0.33333   0.66667   0.00600     1.00000     0.00000   0.00000   0.01675
+   17   0.66667   0.33333   0.99400     1.00000     0.00000  -0.00000  -0.01675
+   16   0.66667   0.33333   0.50600     1.00000     0.00000   0.00000  -0.01675
+   18   0.33333   0.66667   0.49400     1.00000     0.00000   0.00000   0.01675
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00156, MAX magmoment shift = 0.00225
+Wyckoff position a (Nb2)
+   20   0.00000  -0.00000  -0.00000     1.00000     0.00000  -0.00000   0.00000
+   19   0.00000   0.00000   0.50000     1.00000    -0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00187, MAX magmoment shift = 0.00224
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     5.9860000000
+_cell_length_b     5.9860000000
+_cell_length_c     12.4130000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  120.0000000000
+_cell_volume       385.1951516151
+
+_space_group_magn.number_BNS "182.182"
+_space_group_magn.name_UNI "P6_3'22'"
+_space_group_magn.name_BNS "P6_3'22'"
+_space_group_magn.number_OG "182.4.1413"
+_space_group_magn.name_OG "P6_3'22'"
+_space_group_magn.point_group_number_Litvin "24.3.89"
+_space_group_magn.point_group_name_UNI "6'22'"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -y,x-y,z,+1 
+3 -x+y,-x,z,+1 
+4 x-y,-y,-z,+1 
+5 y,x,-z,+1 
+6 -x,-x+y,-z,+1 
+7 x-y,x,z+1/2,-1 
+8 -x,-y,z+1/2,-1 
+9 y,-x+y,z+1/2,-1 
+10 x,x-y,-z+1/2,-1 
+11 -x+y,y,-z+1/2,-1 
+12 -y,-x,-z+1/2,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+
+loop_
+_atom_type_symbol
+Ni    
+Se    
+Nb    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Ni1 Ni   2 d  0.3333333333  0.6666666667  0.7500000000  1.0000000000 0,0,0    
+Se1 Se  12 i  0.3319999845  0.0009999815  0.6310000085  1.0000000000 Dx,Dy,Dz 
+Nb1 Nb   4 f  0.3333333333  0.6666666667  0.0060000092  1.0000000000 0,0,Dz   
+Nb2 Nb   2 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0    
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ni1          0.0000000000     0.0000000000     1.2345000000 0,0,Mz
+
+# end of cif

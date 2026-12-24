@@ -1,0 +1,51 @@
+data_anyt.am-1-5_UCr2Si2C
+_chemical_formula_structural  'UCr2Si2C'
+_chemical_formula_sum         'C1 Cr2 Si2 U1'
+
+_cell_length_a    3.98300000
+_cell_length_b    3.98300000
+_cell_length_c    5.16000000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      81.859731
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+U1       U     0.00000000  0.00000000  0.00000000  1.0000
+Cr1      Cr    0.00000000  0.50000000  0.50000000  1.0000
+Cr2      Cr    0.50000000  0.00000000  0.50000000  1.0000
+Si1      Si    0.50000000  0.50000000  0.22470000  1.0000
+Si2      Si    0.50000000  0.50000000  0.77530000  1.0000
+C1       C     0.00000000  0.00000000  0.50000000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+U1         0.000000   0.000000   0.104000 mx,my,mz
+Cr1        0.000000   0.000000   0.230000 mx,my,mz
+Cr2        0.000000   0.000000  -0.210000 mx,my,mz
+Si1        0.000000   0.000000   0.001000 mx,my,mz
+Si2        0.000000   0.000000   0.001000 mx,my,mz

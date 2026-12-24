@@ -1,0 +1,72 @@
+data_anyt.am-1-133_CaIrO3
+_chemical_formula_structural  'CaIrO3'
+_chemical_formula_sum         'Ca4 Ir4 O12'
+
+_cell_length_a    3.14720000
+_cell_length_b    9.86550000
+_cell_length_c    7.30180000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      226.711409
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ca1      Ca    0.00000000  0.74920000  0.25000000  1.0000
+Ca2      Ca    0.50000000  0.24920000  0.25000000  1.0000
+Ca3      Ca    0.00000000  0.25080000  0.75000000  1.0000
+Ca4      Ca    0.50000000  0.75080000  0.75000000  1.0000
+Ir1      Ir    0.00000000  0.00000000  0.00000000  1.0000
+Ir2      Ir    0.50000000  0.50000000  0.00000000  1.0000
+Ir3      Ir    0.00000000  0.00000000  0.50000000  1.0000
+Ir4      Ir    0.50000000  0.50000000  0.50000000  1.0000
+O1       O     0.00000000  0.07790000  0.25000000  1.0000
+O2       O     0.50000000  0.57790000  0.25000000  1.0000
+O3       O     0.00000000  0.92210000  0.75000000  1.0000
+O4       O     0.50000000  0.42210000  0.75000000  1.0000
+O5       O     0.00000000  0.36580000  0.44520000  1.0000
+O6       O     0.50000000  0.86580000  0.44520000  1.0000
+O7       O     0.00000000  0.36580000  0.05480000  1.0000
+O8       O     0.50000000  0.86580000  0.05480000  1.0000
+O9       O     0.00000000  0.63420000  0.55480000  1.0000
+O10      O     0.50000000  0.13420000  0.55480000  1.0000
+O11      O     0.00000000  0.63420000  0.94520000  1.0000
+O12      O     0.50000000  0.13420000  0.94520000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ir1        0.000000   0.000000   0.625000 mx,my,mz
+Ir2        0.000000   0.000000   0.625000 mx,my,mz
+Ir3        0.000000   0.000000  -0.624000 mx,my,mz
+Ir4        0.000000   0.000000  -0.624000 mx,my,mz
+O5         0.000000   0.000000  -0.042000 mx,my,mz
+O6         0.000000   0.000000  -0.042000 mx,my,mz
+O7         0.000000   0.000000   0.042000 mx,my,mz
+O8         0.000000   0.000000   0.042000 mx,my,mz
+O9         0.000000   0.000000  -0.042000 mx,my,mz
+O10        0.000000   0.000000  -0.042000 mx,my,mz
+O11        0.000000   0.000000   0.042000 mx,my,mz
+O12        0.000000   0.000000   0.042000 mx,my,mz

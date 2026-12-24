@@ -1,0 +1,82 @@
+data_anyt.am-1-89_FeF3
+_chemical_formula_structural  'FeF3'
+_chemical_formula_sum         'F18 Fe6'
+
+_cell_length_a    5.20300000
+_cell_length_b    5.20300000
+_cell_length_c    13.33610000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000000
+_cell_volume      312.656259
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Fe1      Fe    0.00000000  0.00000000  0.00000000  1.0000
+Fe2      Fe    0.33333333  0.66666667  0.66666667  1.0000
+Fe3      Fe    0.66666667  0.33333333  0.33333333  1.0000
+Fe4      Fe    0.33333333  0.66666667  0.16666667  1.0000
+Fe5      Fe    0.66666667  0.33333333  0.83333333  1.0000
+Fe6      Fe    0.00000000  0.00000000  0.50000000  1.0000
+F1       F     0.58540000  0.00000000  0.25000000  1.0000
+F2       F     0.91873333  0.66666667  0.91666667  1.0000
+F3       F     0.25206667  0.33333333  0.58333333  1.0000
+F4       F     0.41460000  0.00000000  0.75000000  1.0000
+F5       F     0.74793333  0.66666667  0.41666667  1.0000
+F6       F     0.08126667  0.33333333  0.08333333  1.0000
+F7       F     0.00000000  0.58540000  0.25000000  1.0000
+F8       F     0.33333333  0.25206667  0.91666667  1.0000
+F9       F     0.66666667  0.91873333  0.58333333  1.0000
+F10      F     0.00000000  0.41460000  0.75000000  1.0000
+F11      F     0.33333333  0.08126667  0.41666667  1.0000
+F12      F     0.66666667  0.74793333  0.08333333  1.0000
+F13      F     0.74793333  0.08126667  0.91666667  1.0000
+F14      F     0.08126667  0.74793333  0.58333333  1.0000
+F15      F     0.41460000  0.41460000  0.25000000  1.0000
+F16      F     0.91873333  0.25206667  0.41666667  1.0000
+F17      F     0.25206667  0.91873333  0.08333333  1.0000
+F18      F     0.58540000  0.58540000  0.75000000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1        0.000000   0.000000   4.401000 mx,my,mz
+Fe2        0.000000   0.000000   4.401000 mx,my,mz
+Fe3        0.000000   0.000000   4.401000 mx,my,mz
+Fe4        0.000000   0.000000  -4.401000 mx,my,mz
+Fe5        0.000000   0.000000  -4.401000 mx,my,mz
+Fe6        0.000000   0.000000  -4.401000 mx,my,mz
+F1         0.000000   0.000000   0.001000 mx,my,mz
+F2         0.000000   0.000000   0.001000 mx,my,mz
+F3         0.000000   0.000000   0.001000 mx,my,mz
+F4         0.000000   0.000000   0.001000 mx,my,mz
+F5         0.000000   0.000000   0.001000 mx,my,mz
+F6         0.000000   0.000000   0.001000 mx,my,mz
+F13        0.000000   0.000000  -0.001000 mx,my,mz
+F14        0.000000   0.000000  -0.001000 mx,my,mz
+F15        0.000000   0.000000  -0.001000 mx,my,mz
+F16        0.000000   0.000000  -0.001000 mx,my,mz
+F17        0.000000   0.000000  -0.001000 mx,my,mz
+F18        0.000000   0.000000  -0.001000 mx,my,mz

@@ -1,0 +1,64 @@
+data_anyt.am-1-9_MnNbP
+_chemical_formula_structural  'MnNbP'
+_chemical_formula_sum         'Mn4 Nb4 P4'
+
+_cell_length_a    6.16610000
+_cell_length_b    3.53250000
+_cell_length_c    7.21990000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      157.262044
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Mn1      Mn    0.14110000  0.25000000  0.55950000  1.0000
+Mn2      Mn    0.35890000  0.75000000  0.05950000  1.0000
+Mn3      Mn    0.85890000  0.75000000  0.44050000  1.0000
+Mn4      Mn    0.64110000  0.25000000  0.94050000  1.0000
+Nb1      Nb    0.03170000  0.25000000  0.17150000  1.0000
+Nb2      Nb    0.46830000  0.75000000  0.67150000  1.0000
+Nb3      Nb    0.96830000  0.75000000  0.82850000  1.0000
+Nb4      Nb    0.53170000  0.25000000  0.32850000  1.0000
+P1       P     0.26740000  0.25000000  0.86880000  1.0000
+P2       P     0.23260000  0.75000000  0.36880000  1.0000
+P3       P     0.73260000  0.75000000  0.13120000  1.0000
+P4       P     0.76740000  0.25000000  0.63120000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Mn1        0.000000   0.000000   3.300000 mx,my,mz
+Mn2        0.000000   0.000000  -3.294000 mx,my,mz
+Mn3        0.000000   0.000000   3.300000 mx,my,mz
+Mn4        0.000000   0.000000  -3.294000 mx,my,mz
+Nb1        0.000000   0.000000   0.023000 mx,my,mz
+Nb2        0.000000   0.000000   0.009000 mx,my,mz
+Nb3        0.000000   0.000000   0.023000 mx,my,mz
+Nb4        0.000000   0.000000   0.009000 mx,my,mz
+P1         0.000000   0.000000   0.031000 mx,my,mz
+P2         0.000000   0.000000  -0.032000 mx,my,mz
+P3         0.000000   0.000000   0.031000 mx,my,mz
+P4         0.000000   0.000000  -0.032000 mx,my,mz

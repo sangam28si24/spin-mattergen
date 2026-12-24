@@ -1,0 +1,118 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -0.39799   0.00000   3.48233
+   0.00000   4.71800   0.00000
+  -4.33401   0.00000  -3.48233
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   3.50500   4.71800   5.55970  90.00000 122.26152  90.00000
+Centering: P
+Number of atoms in unit cell:
+    6
+Type of each atom:
+4*F 2*Cr 
+         Position                     Magnetic moment        
+    1 F   0.74700  0.29700  0.70300   0.000  0.000  0.000  
+    2 F   0.25300  0.79700  0.79700    0.000  0.000 0.000  
+    3 F   0.25300  0.70300  0.29700   0.000  0.000  0.000  
+    4 F   0.74700  0.20300  0.20300    0.000  0.000 0.000  
+    5 Cr  0.00000  0.00000  0.00000    3.470  0.000 -0.496  
+    6 Cr  0.00000  0.50000  0.50000   -3.469  0.000  0.496  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 14.75   P2_1/c.1                   
+Origin at    0.50000   0.50000   0.50000
+Vectors a,b,c:
+   1.00000   0.00000   0.00000
+   0.00000   1.00000   0.00000
+  -0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   3.50500   4.71800   5.55970  90.00000 122.26152  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position e (F1), x =  0.24700, y = -0.20300, z =  0.20300, mx = -0.01100, my =  0.00000, mz =  0.00200
+    1   0.24700   0.79700   0.20300     1.00000    -0.01100   0.00000   0.00200
+    3   0.75300   0.20300   0.79700     1.00000    -0.01100   0.00000   0.00200
+    2   0.75300   0.29700   0.29700     1.00000     0.01100   0.00000  -0.00200
+    4   0.24700   0.70300   0.70300     1.00000     0.01100   0.00000  -0.00200
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position b (Cr1), mx = -3.46950, my =  0.00050, mz =  0.49600
+    6   0.50000   0.00000  -0.00000     1.00000    -3.46950   0.00050   0.49600
+    5   0.50000   0.50000   0.50000     1.00000     3.46950   0.00050  -0.49600
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00071, MAX magmoment shift = 0.00071
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     3.5050000000
+_cell_length_b     4.7180000000
+_cell_length_c     5.5596982523
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   122.2615229291
+_cell_angle_gamma  90.0000000000
+_cell_volume       77.7450373738
+
+_space_group_magn.number_BNS "14.75"
+_space_group_magn.name_UNI "P2_1/c.1"
+_space_group_magn.name_BNS "P2_1/c"
+_space_group_magn.number_OG "14.1.86"
+_space_group_magn.name_OG "P2_1/c"
+_space_group_magn.point_group_number_Litvin "5.1.12"
+_space_group_magn.point_group_name_UNI "2/m.1"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,y+1/2,-z+1/2,+1 
+3 -x,-y,-z,+1 
+4 x,-y+1/2,z+1/2,+1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+
+loop_
+_atom_type_symbol
+F     
+Cr    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+F1  F    4 e  0.2469999939  0.7969999946  0.2030000054  1.0000000000 Dx,Dy,Dz 
+Cr1 Cr   2 b  0.5000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0    
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Cr1         -3.4695000000     0.0000000000     0.4960000000 Mx,0,Mz
+
+# end of cif

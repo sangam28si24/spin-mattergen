@@ -1,0 +1,155 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  10.00350   0.00000   0.00000
+   0.00000  10.00350   0.00000
+   0.00000   0.00000   2.99770
+Lattice parameters, a,b,c,alpha,beta,gamma:
+  10.00350  10.00350   2.99770  90.00000  90.00000  90.00000
+Centering: P
+Number of atoms in unit cell:
+   14
+Type of each atom:
+4*Ti 10*In 
+         Position                     Magnetic moment        
+    1 Ti  0.17917  0.67917  0.50000    0.634  0.635  0.000  
+    2 Ti  0.82083  0.32083  0.50000    0.635  0.635  0.000  
+    3 Ti  0.32083  0.17917  0.50000   -0.635 -0.635 0.000  
+    4 Ti  0.67917  0.82083  0.50000   -0.634 -0.635  0.000  
+    5 In  0.00000  0.50000  0.00000   0.000 0.000  0.000  
+    6 In  0.50000  0.00000  0.00000    0.000  0.000  0.000  
+    7 In  0.06336  0.20674  0.00000   0.000 0.000  0.000  
+    8 In  0.93664  0.79326  0.00000   0.000 0.000  0.000  
+    9 In  0.43664  0.70674  0.00000    0.000  0.000  0.000  
+   10 In  0.56336  0.29326  0.00000    0.000  0.000  0.000  
+   11 In  0.70674  0.56336  0.00000   0.000 0.000  0.000  
+   12 In  0.29326  0.43664  0.00000   0.000 0.000  0.000  
+   13 In  0.20674  0.93664  0.00000    0.000  0.000  0.000  
+   14 In  0.79326  0.06336  0.00000    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 65.486  Cmm'm'                     
+Origin at    0.50000   0.00000   0.00000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+  14.14709  14.14709   2.99770  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position h (Ti1), x = -0.32083, mx =  0.89767
+    1   0.67917   0.00000   0.50000     1.00000     0.89767   0.00000   0.00000
+    2   0.32083   0.00000   0.50000     1.00000     0.89767   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00061, MAX magmoment shift = 0.00079
+Wyckoff position j (Ti2), y =  0.17917, mx = -0.89767
+    3   0.50000   0.67917   0.50000     1.00000    -0.89767   0.00000   0.00000
+    4   0.50000   0.32083   0.50000     1.00000    -0.89767   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00170, MAX magmoment shift = 0.00203
+Wyckoff position b (In1), mx = -0.03748
+    5   0.50000   0.00000   0.00000     1.00000    -0.03748   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00071, MAX magmoment shift = 0.00071
+Wyckoff position a (In2), mx =  0.03677
+    6  -0.00000   0.00000   0.00000     1.00000     0.03677   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position p (In3), x = -0.11495, y =  0.32169, mx = -0.00141, my =  0.00000
+    7   0.38505   0.82169   0.00000     1.00000    -0.00141   0.00000   0.00000
+    8   0.61495   0.17831   0.00000     1.00000    -0.00141   0.00000   0.00000
+   12   0.61495   0.82169   0.00000     1.00000    -0.00141   0.00000   0.00000
+   11   0.38505   0.17831   0.00000     1.00000    -0.00141   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position p (In4), x =  0.32169, y =  0.38505, mx =  0.00159, my = -0.00018
+    9   0.82169   0.88505   0.00000     1.00000     0.00159  -0.00018   0.00000
+   10   0.17831   0.11495   0.00000     1.00000     0.00159  -0.00018   0.00000
+   14   0.17831   0.88505   0.00000     1.00000     0.00159   0.00018   0.00000
+   13   0.82169   0.11495   0.00000     1.00000     0.00159   0.00018   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00043, MAX magmoment shift = 0.00075
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     14.1470853712
+_cell_length_b     14.1470853712
+_cell_length_c     2.9977000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       599.9597514437
+
+_space_group_magn.number_BNS "65.486"
+_space_group_magn.name_UNI "Cmm'm'"
+_space_group_magn.name_BNS "Cmm'm'"
+_space_group_magn.number_OG "65.6.550"
+_space_group_magn.name_OG "Cmm'm'"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 x,-y,-z,+1 
+3 -x,-y,-z,+1 
+4 -x,y,z,+1 
+5 -x,y,-z,-1 
+6 -x,-y,z,-1 
+7 x,-y,z,-1 
+8 x,y,-z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+Ti    
+In    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Ti1 Ti   4 h  0.6791700088  0.0000000000  0.5000000000  1.0000000000 Dx,0,0  
+Ti2 Ti   4 j  0.0000000000  0.1791700088  0.5000000000  1.0000000000 0,Dy,0  
+In1 In   2 b  0.5000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0   
+In2 In   2 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0   
+In3 In   8 p  0.8850499997  0.3216900108  0.0000000000  1.0000000000 Dx,Dy,0 
+In4 In   8 p  0.3216900108  0.3850499997  0.0000000000  1.0000000000 Dx,Dy,0 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ti1          0.8976720587     0.0000000000     0.0000000000 Mx,0,0
+Ti2         -0.8976720587     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

@@ -1,0 +1,76 @@
+data_anyt.am-1-157_CsCoCl3
+_chemical_formula_structural  'CsCoCl3'
+_chemical_formula_sum         'Cl18 Co6 Cs6'
+
+_cell_length_a    12.47410000
+_cell_length_b    12.47410000
+_cell_length_c    6.03150000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000000
+_cell_volume      812.782616
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Cs1      Cs    0.66666667  0.00000000  0.75000000  1.0000
+Cs2      Cs    0.00000000  0.66666667  0.75000000  1.0000
+Cs3      Cs    0.33333333  0.33333333  0.75000000  1.0000
+Cs4      Cs    0.33333333  0.00000000  0.25000000  1.0000
+Cs5      Cs    0.00000000  0.33333333  0.25000000  1.0000
+Cs6      Cs    0.66666667  0.66666667  0.25000000  1.0000
+Co1      Co    0.00000000  0.00000000  0.00000000  1.0000
+Co2      Co    0.00000000  0.00000000  0.50000000  1.0000
+Co3      Co    0.33333333  0.66666667  0.00000000  1.0000
+Co4      Co    0.66666667  0.33333333  0.50000000  1.0000
+Co5      Co    0.66666667  0.33333333  0.00000000  1.0000
+Co6      Co    0.33333333  0.66666667  0.50000000  1.0000
+Cl1      Cl    0.84550000  0.00000000  0.25000000  1.0000
+Cl2      Cl    0.00000000  0.84550000  0.25000000  1.0000
+Cl3      Cl    0.15450000  0.15450000  0.25000000  1.0000
+Cl4      Cl    0.15450000  0.00000000  0.75000000  1.0000
+Cl5      Cl    0.00000000  0.15450000  0.75000000  1.0000
+Cl6      Cl    0.84550000  0.84550000  0.75000000  1.0000
+Cl7      Cl    0.17884000  0.66666667  0.25000000  1.0000
+Cl8      Cl    0.33333333  0.51217333  0.25000000  1.0000
+Cl9      Cl    0.48782667  0.82116000  0.25000000  1.0000
+Cl10     Cl    0.66666667  0.17884000  0.25000000  1.0000
+Cl11     Cl    0.82116000  0.48782667  0.25000000  1.0000
+Cl12     Cl    0.51217333  0.33333333  0.25000000  1.0000
+Cl13     Cl    0.82116000  0.33333333  0.75000000  1.0000
+Cl14     Cl    0.66666667  0.48782667  0.75000000  1.0000
+Cl15     Cl    0.51217333  0.17884000  0.75000000  1.0000
+Cl16     Cl    0.33333333  0.82116000  0.75000000  1.0000
+Cl17     Cl    0.17884000  0.51217333  0.75000000  1.0000
+Cl18     Cl    0.48782667  0.66666667  0.75000000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Co1        0.000000   0.000000   2.665000 mx,my,mz
+Co2        0.000000   0.000000  -2.665000 mx,my,mz
+Co3        0.000000   0.000000  -2.665000 mx,my,mz
+Co4        0.000000   0.000000   2.665000 mx,my,mz
+Co5        0.000000   0.000000  -2.665000 mx,my,mz
+Co6        0.000000   0.000000   2.665000 mx,my,mz

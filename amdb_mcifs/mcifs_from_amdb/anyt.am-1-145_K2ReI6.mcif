@@ -1,0 +1,72 @@
+data_anyt.am-1-145_K2ReI6
+_chemical_formula_structural  'K2ReI6'
+_chemical_formula_sum         'I12 K4 Re2'
+
+_cell_length_a    7.84400000
+_cell_length_b    7.89600000
+_cell_length_c    11.36300000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.350000
+_cell_angle_gamma 90.000000
+_cell_volume      703.768182
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+K1       K     0.98450000  0.45500000  0.25106000  1.0000
+K2       K     0.51550000  0.95500000  0.24894000  1.0000
+K3       K     0.01550000  0.54500000  0.74894000  1.0000
+K4       K     0.48450000  0.04500000  0.75106000  1.0000
+Re1      Re    0.00000000  0.00000000  0.00000000  1.0000
+Re2      Re    0.50000000  0.50000000  0.50000000  1.0000
+I1       I     0.19915000  0.28113000  0.97889000  1.0000
+I2       I     0.30085000  0.78113000  0.52111000  1.0000
+I3       I     0.80085000  0.71887000  0.02111000  1.0000
+I4       I     0.69915000  0.21887000  0.47889000  1.0000
+I5       I     0.28009000  0.79933000  0.97209000  1.0000
+I6       I     0.21991000  0.29933000  0.52791000  1.0000
+I7       I     0.71991000  0.20067000  0.02791000  1.0000
+I8       I     0.78009000  0.70067000  0.47209000  1.0000
+I9       I     0.05271000  0.99796000  0.23758000  1.0000
+I10      I     0.44729000  0.49796000  0.26242000  1.0000
+I11      I     0.94729000  0.00204000  0.76242000  1.0000
+I12      I     0.55271000  0.50204000  0.73758000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Re1        0.000000   0.000000   2.150000 mx,my,mz
+Re2        0.000000   0.000000  -2.150000 mx,my,mz
+I1         0.000000   0.000000   0.033000 mx,my,mz
+I2         0.000000   0.000000  -0.033000 mx,my,mz
+I3         0.000000   0.000000   0.033000 mx,my,mz
+I4         0.000000   0.000000  -0.033000 mx,my,mz
+I5         0.000000   0.000000   0.030000 mx,my,mz
+I6         0.000000   0.000000  -0.030000 mx,my,mz
+I7         0.000000   0.000000   0.030000 mx,my,mz
+I8         0.000000   0.000000  -0.030000 mx,my,mz
+I9         0.000000   0.000000   0.024000 mx,my,mz
+I10        0.000000   0.000000  -0.023000 mx,my,mz
+I11        0.000000   0.000000   0.024000 mx,my,mz
+I12        0.000000   0.000000  -0.023000 mx,my,mz

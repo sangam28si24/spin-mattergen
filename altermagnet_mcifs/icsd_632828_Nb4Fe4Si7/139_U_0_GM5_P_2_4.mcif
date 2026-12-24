@@ -1,0 +1,201 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -6.32600   6.32600   2.49050
+   6.32600  -6.32600   2.49050
+   6.32600   6.32600  -2.49050
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   9.28650   9.28650   9.28650  94.12445  94.12445 148.88743
+Centering: P
+Number of atoms in unit cell:
+   30
+Type of each atom:
+14*Si 8*Fe 8*Nb 
+         Position                     Magnetic moment        
+    1 Si  0.29300  0.29300  0.58600    0.000  0.000  0.000  
+    2 Si  0.70700  0.70700  0.41400    0.000  0.000  0.000  
+    3 Si  0.29300  0.70700  0.00000    0.000 0.000 0.000  
+    4 Si  0.70700  0.29300  0.00000    0.000 0.000 0.000  
+    5 Si  0.00000  0.29200  0.29200    0.000  0.000  0.000  
+    6 Si  0.00000  0.70800  0.70800    0.000  0.000  0.000  
+    7 Si  0.29200  0.00000  0.29200    0.000  0.000  0.000  
+    8 Si  0.70800  0.00000  0.70800    0.000  0.000  0.000  
+    9 Si  0.50000  0.90700  0.40700    0.000  0.000  0.000  
+   10 Si  0.50000  0.09300  0.59300    0.000  0.000  0.000  
+   11 Si  0.90700  0.50000  0.40700    0.000  0.000  0.000  
+   12 Si  0.09300  0.50000  0.59300    0.000  0.000  0.000  
+   13 Si  0.25000  0.25000  0.00000    0.000  0.000  0.000  
+   14 Si  0.75000  0.75000  0.00000    0.000  0.000  0.000  
+   15 Fe  0.89800  0.39800  0.79600    0.000  0.498  0.494  
+   16 Fe  0.60200  0.10200  0.20400    0.000  0.493  0.492  
+   17 Fe  0.10200  0.60200  0.20400    0.000  0.498  0.496  
+   18 Fe  0.39800  0.89800  0.79600    0.000  0.495  0.495  
+   19 Fe  0.39800  0.60200  0.50000   -0.000 -0.482 -0.479  
+   20 Fe  0.10200  0.89800  0.50000   0.000 -0.486 -0.479  
+   21 Fe  0.60200  0.39800  0.50000   0.000 -0.485 -0.478  
+   22 Fe  0.89800  0.10200  0.50000    0.000 -0.479 -0.480  
+   23 Nb  0.13900  0.13900  0.27800    0.000  0.000  0.000  
+   24 Nb  0.86100  0.86100  0.72200    0.000  0.000  0.000  
+   25 Nb  0.13900  0.86100  0.00000   0.000 0.000 0.000  
+   26 Nb  0.86100  0.13900  0.00000    0.000 0.000 0.000  
+   27 Nb  0.50000  0.69600  0.19600   0.000  0.000  0.000  
+   28 Nb  0.50000  0.30400  0.80400    0.000  0.000  0.000  
+   29 Nb  0.69600  0.50000  0.19600    0.000  0.000  0.000  
+   30 Nb  0.30400  0.50000  0.80400    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 71.536  Im'm'm                     
+Origin at    0.00000  -0.00000   0.00000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+   0.00000   1.00000   1.00000
+   1.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   4.98100  12.65200  12.65200  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position l (Si1), y =  0.29300, z =  0.29300, my =  0.00954, mz =  0.00000
+    1   0.00000   0.29300   0.29300     1.00000     0.00000   0.00954   0.00000
+    2   0.50000   0.20700   0.20700     1.00000     0.00000   0.00954   0.00000
+    4   0.50000   0.79300   0.20700     1.00000     0.00000  -0.00954   0.00000
+    3   0.50000   0.20700   0.79300     1.00000     0.00000  -0.00954   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position g (Si2), y =  0.29200, mz =  0.00000
+    5   0.00000   0.29200   0.00000     1.00000     0.00000   0.00000   0.00000
+    6   0.00000   0.70800   0.00000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position i (Si3), z =  0.29200, mz =  0.00000
+    7   0.00000   0.00000   0.29200     1.00000     0.00000   0.00000   0.00000
+    8   0.00000   0.00000   0.70800     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position h (Si4), y = -0.09300, mz =  0.00000
+    9   0.50000   0.40700   0.00000     1.00000    -0.00000   0.00000   0.00000
+   10  -0.00000   0.09300   0.50000     1.00000    -0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00136, MAX magmoment shift = 0.00136
+Wyckoff position j (Si5), z =  0.40700, mz =  0.00000
+   11   0.50000   0.00000   0.40700     1.00000    -0.00000   0.00000   0.00000
+   12   0.00000   0.50000   0.09300     1.00000    -0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00136, MAX magmoment shift = 0.00136
+Wyckoff position e (Si6), x =  0.25000, mz =  0.00000
+   13   0.25000  -0.00000   0.00000     1.00000     0.00000   0.00000   0.00000
+   14   0.75000   0.00000  -0.00000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position o (Fe1), x = -0.25000, y = -0.35200, z =  0.14800, mx =  0.00054, my =  0.66315, mz =  0.00170
+   15   0.25000   0.14800   0.64800     1.00000     0.00054   0.66315   0.00170
+   17   0.25000   0.35200   0.85200     1.00000     0.00054   0.66315   0.00170
+   21   0.25000   0.14800   0.35200     1.00000    -0.00054  -0.66315   0.00170
+   19   0.25000   0.35200   0.14800     1.00000    -0.00054  -0.66315   0.00170
+   16   0.25000   0.85200   0.35200     1.00000    -0.00054   0.66315   0.00170
+   20   0.25000   0.64800   0.85200     1.00000     0.00054  -0.66315   0.00170
+   22   0.25000   0.85200   0.64800     1.00000     0.00054  -0.66315   0.00170
+   18   0.25000   0.64800   0.14800     1.00000    -0.00054   0.66315   0.00170
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00901, MAX magmoment shift = 0.01017
+Wyckoff position l (Nb1), y =  0.13900, z =  0.13900, my =  0.03900, mz =  0.00017
+   23   0.00000   0.13900   0.13900     1.00000     0.00000   0.03900   0.00017
+   24   0.50000   0.36100   0.36100     1.00000     0.00000   0.03900   0.00017
+   26   0.50000   0.63900   0.36100     1.00000     0.00000  -0.03900   0.00017
+   25   0.50000   0.36100   0.63900     1.00000     0.00000  -0.03900   0.00017
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00345, MAX magmoment shift = 0.00417
+Wyckoff position h (Nb2), y = -0.30400, mz = -0.00034
+   27   0.50000   0.19600   0.00000     1.00000     0.00000   0.00000  -0.00034
+   28   0.00000   0.30400   0.50000     1.00000    -0.00000   0.00000  -0.00034
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00244, MAX magmoment shift = 0.00275
+Wyckoff position j (Nb3), z =  0.19600, mz =  0.00068
+   29   0.50000   0.00000   0.19600     1.00000     0.00000   0.00000   0.00068
+   30   0.00000   0.50000   0.30400     1.00000     0.00000   0.00000   0.00068
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00238, MAX magmoment shift = 0.00301
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     4.9810000000
+_cell_length_b     12.6520000000
+_cell_length_c     12.6520000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       797.3241310240
+
+_space_group_magn.number_BNS "71.536"
+_space_group_magn.name_UNI "Im'm'm"
+_space_group_magn.name_BNS "Im'm'm"
+_space_group_magn.number_OG "71.4.624"
+_space_group_magn.name_OG "Im'm'm"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,z,+1 
+3 -x,-y,-z,+1 
+4 x,y,-z,+1 
+5 x,-y,-z,-1 
+6 -x,y,-z,-1 
+7 -x,y,z,-1 
+8 x,-y,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z+1/2,+1 
+
+loop_
+_atom_type_symbol
+Si    
+Fe    
+Nb    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Si1 Si   8 l  0.0000000000  0.2929999977  0.2929999977  1.0000000000 0,Dy,Dz  
+Si2 Si   4 g  0.0000000000  0.2919999957  0.0000000000  1.0000000000 0,Dy,0   
+Si3 Si   4 i  0.0000000000  0.0000000000  0.2919999957  1.0000000000 0,0,Dz   
+Si4 Si   4 h  0.0000000000 -0.0929999818  0.5000000000  1.0000000000 0,Dy,0   
+Si5 Si   4 j  0.5000000000  0.0000000000  0.4070000182  1.0000000000 0,0,Dz   
+Si6 Si   4 e  0.2500000000  0.0000000000  0.0000000000  1.0000000000 Dx,0,0   
+Fe1 Fe  16 o  0.7500000000  0.6480000019  0.1480000019  1.0000000000 Dx,Dy,Dz 
+Nb1 Nb   8 l  0.0000000000  0.1389999986  0.1389999986  1.0000000000 0,Dy,Dz  
+Nb2 Nb   4 h  0.0000000000  0.6959999875  0.5000000000  1.0000000000 0,Dy,0   
+Nb3 Nb   4 j  0.5000000000  0.0000000000  0.1959999875  1.0000000000 0,0,Dz   
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1          0.0000000000     0.6631517641     0.0000000000 0,My,0
+
+# end of cif

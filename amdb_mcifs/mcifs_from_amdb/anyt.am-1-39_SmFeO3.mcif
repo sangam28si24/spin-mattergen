@@ -1,0 +1,74 @@
+data_anyt.am-1-39_SmFeO3
+_chemical_formula_structural  'SmFeO3'
+_chemical_formula_sum         'Fe4 O12 Sm4'
+
+_cell_length_a    5.39830000
+_cell_length_b    5.59870000
+_cell_length_c    7.70710000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      232.935246
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sm1      Sm    0.48662000  0.44325000  0.75000000  1.0000
+Sm2      Sm    0.98662000  0.05675000  0.25000000  1.0000
+Sm3      Sm    0.51338000  0.55675000  0.25000000  1.0000
+Sm4      Sm    0.01338000  0.94325000  0.75000000  1.0000
+Fe1      Fe    0.00000000  0.50000000  0.00000000  1.0000
+Fe2      Fe    0.50000000  0.00000000  0.00000000  1.0000
+Fe3      Fe    0.50000000  0.00000000  0.50000000  1.0000
+Fe4      Fe    0.00000000  0.50000000  0.50000000  1.0000
+O1       O     0.59476000  0.02891000  0.75000000  1.0000
+O2       O     0.09476000  0.47109000  0.25000000  1.0000
+O3       O     0.40524000  0.97109000  0.25000000  1.0000
+O4       O     0.90524000  0.52891000  0.75000000  1.0000
+O5       O     0.69947000  0.29913000  0.04971000  1.0000
+O6       O     0.19947000  0.20087000  0.95029000  1.0000
+O7       O     0.30053000  0.70087000  0.95029000  1.0000
+O8       O     0.80053000  0.79913000  0.04971000  1.0000
+O9       O     0.80053000  0.79913000  0.45029000  1.0000
+O10      O     0.30053000  0.70087000  0.54971000  1.0000
+O11      O     0.19947000  0.20087000  0.54971000  1.0000
+O12      O     0.69947000  0.29913000  0.45029000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1        0.000000   0.000000   4.208000 mx,my,mz
+Fe2        0.000000   0.000000  -4.209000 mx,my,mz
+Fe3        0.000000   0.000000   4.209000 mx,my,mz
+Fe4        0.000000   0.000000  -4.209000 mx,my,mz
+O2         0.000000   0.000000   0.001000 mx,my,mz
+O4         0.000000   0.000000   0.001000 mx,my,mz
+O5         0.000000   0.000000   0.007000 mx,my,mz
+O6         0.000000   0.000000  -0.007000 mx,my,mz
+O7         0.000000   0.000000   0.007000 mx,my,mz
+O8         0.000000   0.000000  -0.007000 mx,my,mz
+O9         0.000000   0.000000   0.007000 mx,my,mz
+O10        0.000000   0.000000  -0.006000 mx,my,mz
+O11        0.000000   0.000000   0.007000 mx,my,mz
+O12        0.000000   0.000000  -0.006000 mx,my,mz

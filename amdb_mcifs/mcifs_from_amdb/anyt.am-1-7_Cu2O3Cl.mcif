@@ -1,0 +1,88 @@
+data_anyt.am-1-7_Cu2O3Cl
+_chemical_formula_structural  'Cu2O3Cl'
+_chemical_formula_sum         'Cl4 Cu8 O12'
+
+_cell_length_a    6.16370000
+_cell_length_b    6.81660000
+_cell_length_c    9.11400000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  99.650000
+_cell_angle_gamma 90.000000
+_cell_volume      377.510664
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Cu1      Cu    0.00000000  0.50000000  0.50000000  1.0000
+Cu2      Cu    0.50000000  0.00000000  0.00000000  1.0000
+Cu3      Cu    0.00000000  0.00000000  0.00000000  1.0000
+Cu4      Cu    0.50000000  0.50000000  0.50000000  1.0000
+Cu5      Cu    0.25900000  0.23580000  0.74680000  1.0000
+Cu6      Cu    0.24100000  0.73580000  0.75320000  1.0000
+Cu7      Cu    0.74100000  0.76420000  0.25320000  1.0000
+Cu8      Cu    0.75900000  0.26420000  0.24680000  1.0000
+Cl1      Cl    0.11300000  0.99560000  0.30800000  1.0000
+Cl2      Cl    0.38700000  0.49560000  0.19200000  1.0000
+Cl3      Cl    0.88700000  0.00440000  0.69200000  1.0000
+Cl4      Cl    0.61300000  0.50440000  0.80800000  1.0000
+O1       O     0.31100000  0.28830000  0.55130000  1.0000
+O2       O     0.18900000  0.78830000  0.94870000  1.0000
+O3       O     0.68900000  0.71170000  0.44870000  1.0000
+O4       O     0.81100000  0.21170000  0.05130000  1.0000
+O5       O     0.42550000  0.99200000  0.77890000  1.0000
+O6       O     0.07450000  0.49200000  0.72110000  1.0000
+O7       O     0.57450000  0.00800000  0.22110000  1.0000
+O8       O     0.92550000  0.50800000  0.27890000  1.0000
+O9       O     0.25230000  0.68440000  0.53620000  1.0000
+O10      O     0.24770000  0.18440000  0.96380000  1.0000
+O11      O     0.74770000  0.31560000  0.46380000  1.0000
+O12      O     0.75230000  0.81560000  0.03620000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Cu1        0.000000   0.000000  -0.136000 mx,my,mz
+Cu2        0.000000   0.000000   0.141000 mx,my,mz
+Cu3        0.000000   0.000000  -0.225000 mx,my,mz
+Cu4        0.000000   0.000000   0.227000 mx,my,mz
+Cu5        0.000000   0.000000   0.053000 mx,my,mz
+Cu6        0.000000   0.000000  -0.050000 mx,my,mz
+Cu7        0.000000   0.000000   0.053000 mx,my,mz
+Cu8        0.000000   0.000000  -0.050000 mx,my,mz
+Cl1        0.000000   0.000000   0.023000 mx,my,mz
+Cl2        0.000000   0.000000  -0.010000 mx,my,mz
+Cl3        0.000000   0.000000   0.023000 mx,my,mz
+Cl4        0.000000   0.000000  -0.010000 mx,my,mz
+O1         0.000000   0.000000  -0.434000 mx,my,mz
+O2         0.000000   0.000000   0.442000 mx,my,mz
+O3         0.000000   0.000000  -0.434000 mx,my,mz
+O4         0.000000   0.000000   0.442000 mx,my,mz
+O5         0.000000   0.000000   0.174000 mx,my,mz
+O6         0.000000   0.000000  -0.170000 mx,my,mz
+O7         0.000000   0.000000   0.174000 mx,my,mz
+O8         0.000000   0.000000  -0.170000 mx,my,mz
+O9         0.000000   0.000000  -0.088000 mx,my,mz
+O10        0.000000   0.000000   0.093000 mx,my,mz
+O11        0.000000   0.000000  -0.088000 mx,my,mz
+O12        0.000000   0.000000   0.093000 mx,my,mz

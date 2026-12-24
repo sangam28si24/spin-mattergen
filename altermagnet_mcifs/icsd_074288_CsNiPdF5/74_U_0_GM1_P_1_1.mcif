@@ -1,0 +1,153 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -3.25200   3.75350   5.29100
+   3.25200  -3.75350   5.29100
+   3.25200   3.75350  -5.29100
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   7.25665   7.25665   7.25665 126.75108 117.70409  86.37391
+Centering: P
+Number of atoms in unit cell:
+   16
+Type of each atom:
+10*F 2*Ni 2*Pd 2*Cs 
+         Position                     Magnetic moment        
+    1 F   0.31820  0.06820  0.25000    0.000  0.000  0.000  
+    2 F   0.68180  0.93180  0.75000    0.000  0.000  0.000  
+    3 F   0.05700  0.34620  0.16280   0.000  0.000  0.000  
+    4 F   0.68340  0.89420  0.33720    0.000 0.000 0.000  
+    5 F   0.31660  0.65380  0.21080   0.000 0.000 0.000  
+    6 F   0.94300  0.10580  0.28920    0.000  0.000  0.000  
+    7 F   0.94300  0.65380  0.83720   0.000  0.000  0.000  
+    8 F   0.31660  0.10580  0.66280    0.000 0.000 0.000  
+    9 F   0.68340  0.34620  0.78920   0.000 0.000 0.000  
+   10 F   0.05700  0.89420  0.71080    0.000  0.000  0.000  
+   11 Ni  0.00000  0.00000  0.00000    0.000  1.782  1.782  
+   12 Ni  0.50000  0.00000  0.50000    0.000 -1.782 -1.782  
+   13 Pd  0.00000  0.00000  0.50000    0.000  0.000  0.000  
+   14 Pd  0.00000  0.50000  0.00000   0.000  0.000 0.000  
+   15 Cs  0.62600  0.37600  0.25000    0.000  0.000  0.000  
+   16 Cs  0.37400  0.62400  0.75000    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 74.554  Imma.1                     
+Origin at   -0.00000  -0.00000  -0.00000
+Vectors a,b,c:
+  -0.00000   1.00000   1.00000
+  -1.00000   0.00000  -1.00000
+  -1.00000  -1.00000   0.00000
+Values of a,b,c,alpha,beta,gamma:
+   6.50400   7.50700  10.58200  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position e (F1), z =  0.06820
+    2   0.00000   0.25000   0.06820     1.00000     0.00000   0.00000   0.00000
+    1   0.50000   0.25000   0.43180     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position j (F2), x = -0.27400, y = -0.43680, z =  0.37980, mx =  0.04123, my =  0.00103, mz =  0.00000
+    3   0.72600   0.56320   0.37980     1.00000     0.04123   0.00103   0.00000
+    6   0.22600   0.93680   0.12020     1.00000     0.04123  -0.00103   0.00000
+    7   0.77400   0.93680   0.12020     1.00000     0.04123   0.00103   0.00000
+    8   0.22600   0.56320   0.12020     1.00000    -0.04123  -0.00103   0.00000
+    5   0.27400   0.06320   0.62020     1.00000    -0.04123   0.00103  -0.00000
+    9   0.22600   0.43680   0.87980     1.00000    -0.04123   0.00103  -0.00000
+    4   0.27400   0.93680   0.37980     1.00000    -0.04123  -0.00103   0.00000
+   10   0.27400   0.56320   0.37980     1.00000     0.04123  -0.00103   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position a (Ni1), mx =  1.59717
+   11   0.00000   0.00000   0.00000     1.00000     1.59717   0.00000   0.00000
+   12   0.00000   0.50000   0.00000     1.00000    -1.59717   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position d (Pd1), my =  0.01241
+   14   0.25000   0.25000   0.75000     1.00000     0.00000   0.01241   0.00000
+   13   0.25000   0.75000   0.25000     1.00000     0.00000  -0.01241   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (Cs1), z =  0.37600
+   16   0.00000   0.25000   0.37600     1.00000     0.00000   0.00000   0.00000
+   15   0.50000   0.25000   0.12400     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     6.5040000000
+_cell_length_b     7.5070000000
+_cell_length_c     10.5820000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       516.6717372960
+
+_space_group_magn.number_BNS "74.554"
+_space_group_magn.name_UNI "Imma.1"
+_space_group_magn.name_BNS "Imma"
+_space_group_magn.number_OG "74.1.650"
+_space_group_magn.name_OG "Imma"
+_space_group_magn.point_group_number_Litvin "8.1.24"
+_space_group_magn.point_group_name_UNI "mmm.1"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 x,-y,-z,+1 
+3 -x,y+1/2,-z,+1 
+4 -x,-y+1/2,z,+1 
+5 -x,-y,-z,+1 
+6 -x,y,z,+1 
+7 x,-y+1/2,z,+1 
+8 x,y+1/2,-z,+1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z+1/2,+1 
+
+loop_
+_atom_type_symbol
+F     
+Ni    
+Pd    
+Cs    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+F1  F    4 e  0.0000000000  0.2500000000  0.0682000090  1.0000000000 0,0,Dz   
+F2  F   16 j  0.7260000109  0.5631999974  0.3798000147  1.0000000000 Dx,Dy,Dz 
+Ni1 Ni   4 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0    
+Pd1 Pd   4 d  0.2500000000  0.2500000000  0.7500000000  1.0000000000 0,0,0    
+Cs1 Cs   4 e  0.0000000000  0.2500000000  0.3759999722  1.0000000000 0,0,Dz   
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ni1          1.5971736846     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

@@ -1,0 +1,72 @@
+data_anyt.am-1-51_LaMnO3
+_chemical_formula_structural  'LaMnO3'
+_chemical_formula_sum         'La4 Mn4 O12'
+
+_cell_length_a    5.74610000
+_cell_length_b    7.66370000
+_cell_length_c    5.53330000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      243.666538
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+La1      La    0.05130000  0.25000000  0.99050000  1.0000
+La2      La    0.94870000  0.75000000  0.00950000  1.0000
+La3      La    0.55130000  0.25000000  0.50950000  1.0000
+La4      La    0.44870000  0.75000000  0.49050000  1.0000
+Mn1      Mn    0.00000000  0.00000000  0.50000000  1.0000
+Mn2      Mn    0.00000000  0.50000000  0.50000000  1.0000
+Mn3      Mn    0.50000000  0.50000000  0.00000000  1.0000
+Mn4      Mn    0.50000000  0.00000000  0.00000000  1.0000
+O1       O     0.48493000  0.25000000  0.07770000  1.0000
+O2       O     0.51507000  0.75000000  0.92230000  1.0000
+O3       O     0.98493000  0.25000000  0.42230000  1.0000
+O4       O     0.01507000  0.75000000  0.57770000  1.0000
+O5       O     0.30850000  0.04080000  0.72270000  1.0000
+O6       O     0.69150000  0.54080000  0.27730000  1.0000
+O7       O     0.69150000  0.95920000  0.27730000  1.0000
+O8       O     0.30850000  0.45920000  0.72270000  1.0000
+O9       O     0.80850000  0.45920000  0.77730000  1.0000
+O10      O     0.19150000  0.95920000  0.22270000  1.0000
+O11      O     0.19150000  0.54080000  0.22270000  1.0000
+O12      O     0.80850000  0.04080000  0.77730000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Mn1        0.000000   0.000000   3.846000 mx,my,mz
+Mn2        0.000000   0.000000  -3.846000 mx,my,mz
+Mn3        0.000000   0.000000  -3.803000 mx,my,mz
+Mn4        0.000000   0.000000   3.802000 mx,my,mz
+O5         0.000000   0.000000   0.021000 mx,my,mz
+O6         0.000000   0.000000  -0.021000 mx,my,mz
+O7         0.000000   0.000000   0.021000 mx,my,mz
+O8         0.000000   0.000000  -0.021000 mx,my,mz
+O9         0.000000   0.000000  -0.011000 mx,my,mz
+O10        0.000000   0.000000   0.011000 mx,my,mz
+O11        0.000000   0.000000  -0.011000 mx,my,mz
+O12        0.000000   0.000000   0.011000 mx,my,mz

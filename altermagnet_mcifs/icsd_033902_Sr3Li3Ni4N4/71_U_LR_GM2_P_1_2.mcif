@@ -1,0 +1,157 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -2.00550   3.54400   8.31500
+   2.00550  -3.54400   8.31500
+   2.00550   3.54400  -8.31500
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   9.25857   9.25857   9.25857 154.98000 134.98798  52.18466
+Centering: P
+Number of atoms in unit cell:
+   14
+Type of each atom:
+3*Li 4*N 4*Ni 3*Sr 
+         Position                     Magnetic moment        
+    1 Li  0.38410  0.88410  0.50000    0.000  0.000  0.000  
+    2 Li  0.61590  0.11590  0.50000    0.000  0.000  0.000  
+    3 Li  0.50000  0.50000  0.00000    0.000  0.000  0.000  
+    4 N   0.11520  0.61520  0.50000    0.000  0.000  0.000  
+    5 N   0.88480  0.38480  0.50000    0.000  0.000  0.000  
+    6 N   0.37970  0.37970  0.00000    0.000  0.000  0.000  
+    7 N   0.62030  0.62030  0.00000    0.000  0.000  0.000  
+    8 Ni  0.63030  0.38010  0.25020    1.156  0.000  1.138  
+    9 Ni  0.12990  0.38010  0.74980   -1.117  0.000 -1.135  
+   10 Ni  0.87010  0.61990  0.25020   -1.117  0.000 -1.135  
+   11 Ni  0.36970  0.61990  0.74980    1.150  0.000  1.133  
+   12 Sr  0.00000  0.00000  0.00000    0.000  0.000  0.000  
+   13 Sr  0.21880  0.21880  0.00000   0.000  0.000 0.000  
+   14 Sr  0.78120  0.78120  0.00000    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 71.536  Im'm'm                     
+Origin at    0.00000   0.00000  -0.00000
+Vectors a,b,c:
+  -0.00000  -1.00000  -1.00000
+   1.00000   0.00000   1.00000
+  -1.00000  -1.00000   0.00000
+Values of a,b,c,alpha,beta,gamma:
+   4.01100   7.08800  16.63000  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position j (Li1), z = -0.38410, mz =  0.00000
+    1   0.00000   0.50000   0.11590     1.00000     0.00000   0.00000   0.00000
+    2   0.50000   0.00000   0.38410     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position c (Li2), mz =  0.00000
+    3   0.00000   0.00000   0.50000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position j (N1), z = -0.11520, mz = -0.00359
+    4   0.00000   0.50000   0.38480     1.00000     0.00000   0.00000  -0.00359
+    5   0.50000   0.00000   0.11520     1.00000     0.00000   0.00000  -0.00359
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position i (N2), z = -0.37970, mz = -0.00180
+    6   0.00000   0.00000   0.62030     1.00000     0.00000   0.00000  -0.00180
+    7   0.00000   0.00000   0.37970     1.00000     0.00000   0.00000  -0.00180
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position l (Ni1), y =  0.25020, z = -0.38010, my =  0.86901, mz = -0.03211
+    8   0.00000   0.25020   0.61990     1.00000    -0.00000   0.86901  -0.03211
+   11   0.50000   0.24980   0.88010     1.00000    -0.00000   0.86901  -0.03211
+   10  -0.00000   0.25020   0.38010     1.00000     0.00000  -0.86901  -0.03211
+    9   0.50000   0.24980   0.11990     1.00000     0.00000  -0.86901  -0.03211
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00155, MAX magmoment shift = 0.00221
+Wyckoff position a (Sr1), mz = -0.00180
+   12   0.00000   0.00000   0.00000     1.00000     0.00000   0.00000  -0.00180
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position i (Sr2), z = -0.21880, mz =  0.00000
+   13   0.00000   0.00000   0.78120     1.00000     0.00000   0.00000   0.00000
+   14  -0.00000   0.00000   0.21880     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00054, MAX magmoment shift = 0.00077
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     4.0110000000
+_cell_length_b     7.0880000000
+_cell_length_c     16.6300000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       472.7903678400
+
+_space_group_magn.number_BNS "71.536"
+_space_group_magn.name_UNI "Im'm'm"
+_space_group_magn.name_BNS "Im'm'm"
+_space_group_magn.number_OG "71.4.624"
+_space_group_magn.name_OG "Im'm'm"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,z,+1 
+3 -x,-y,-z,+1 
+4 x,y,-z,+1 
+5 x,-y,-z,-1 
+6 -x,y,-z,-1 
+7 -x,y,z,-1 
+8 x,-y,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z+1/2,+1 
+
+loop_
+_atom_type_symbol
+Li    
+N     
+Ni    
+Sr    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Li1 Li   4 j  0.5000000000  0.0000000000  0.6159000043  1.0000000000 0,0,Dz  
+Li2 Li   2 c  0.5000000000  0.5000000000  0.0000000000  1.0000000000 0,0,0   
+N1  N    4 j  0.5000000000  0.0000000000  0.8847999983  1.0000000000 0,0,Dz  
+N2  N    4 i  0.0000000000  0.0000000000  0.6202999949  1.0000000000 0,0,Dz  
+Ni1 Ni   8 l  0.0000000000  0.2502000332  0.6198999957  1.0000000000 0,Dy,Dz 
+Sr1 Sr   2 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0   
+Sr2 Sr   4 i  0.0000000000  0.0000000000  0.7811999992  1.0000000000 0,0,Dz  
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ni1          0.0000000000     0.8690070479     0.0000000000 0,My,0
+
+# end of cif

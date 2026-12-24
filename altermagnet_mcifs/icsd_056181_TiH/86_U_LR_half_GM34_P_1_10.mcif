@@ -1,0 +1,123 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   4.21000   0.00000   0.00000
+   0.00000   4.21000   0.00000
+   0.00000   0.00000   4.60000
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   4.21000   4.21000   4.60000  90.00000  90.00000  90.00000
+Centering: P
+Number of atoms in unit cell:
+    8
+Type of each atom:
+4*H 4*Ti 
+         Position                     Magnetic moment        
+    1 H   0.75000  0.75000  0.75000    0.000  0.000  0.000  
+    2 H   0.25000  0.25000  0.25000    0.000  0.000  0.000  
+    3 H   0.75000  0.75000  0.25000    0.000  0.000  0.000  
+    4 H   0.25000  0.25000  0.75000    0.000  0.000  0.000  
+    5 Ti  0.00000  0.00000  0.00000    0.324  0.000  0.000  
+    6 Ti  0.50000  0.50000  0.00000    0.323  0.000  0.000  
+    7 Ti  0.50000  0.00000  0.50000   -0.324  0.000  0.000  
+    8 Ti  0.00000  0.50000  0.50000   -0.324  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 66.496  Ccc'm'                     
+Origin at    0.75000   0.25000   0.50000
+Vectors a,b,c:
+  -0.00000   1.00000   0.00000
+  -1.00000   0.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   4.21000   4.21000   4.60000  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 2
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position b (H1), mx =  0.00000
+    1   0.50000   0.00000   0.25000     1.00000     0.00000   0.00000   0.00000
+    2   0.50000   0.00000   0.75000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position f (Ti1), mx =  0.00000, my =  0.32375
+    7   0.25000   0.75000   0.00000     1.00000     0.00000   0.32375   0.00000
+    5   0.25000   0.25000   0.50000     1.00000     0.00000  -0.32375   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00043, MAX magmoment shift = 0.00075
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     4.2100000000
+_cell_length_b     4.2100000000
+_cell_length_c     4.6000000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       81.5308600000
+
+_space_group_magn.number_BNS "66.496"
+_space_group_magn.name_UNI "Ccc'm'"
+_space_group_magn.name_BNS "Ccc'm'"
+_space_group_magn.number_OG "66.6.569"
+_space_group_magn.name_OG "Ccc'm'"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 x,-y,-z+1/2,+1 
+3 -x,-y,-z,+1 
+4 -x,y,z+1/2,+1 
+5 -x,y,-z+1/2,-1 
+6 -x,-y,z,-1 
+7 x,-y,z+1/2,-1 
+8 x,y,-z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+H     
+Ti    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+H1  H    4 b  0.0000000000  0.5000000000  0.2500000000  1.0000000000 0,0,0 
+Ti1 Ti   4 f  0.2500000000  0.7500000000  0.0000000000  1.0000000000 0,0,0 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ti1          0.0000000000     0.3237500000     0.0000000000 0,My,0
+
+# end of cif

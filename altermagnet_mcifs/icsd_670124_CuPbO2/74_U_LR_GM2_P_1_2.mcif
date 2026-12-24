@@ -1,0 +1,133 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -2.71245   4.40602   2.46193
+   2.71245  -4.40602   2.46193
+   2.71245   4.40602  -2.46193
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   5.72988   5.72988   5.72988 123.49125  79.47971 129.10726
+Centering: P
+Number of atoms in unit cell:
+    8
+Type of each atom:
+4*O 2*Cu 2*Pb 
+         Position                     Magnetic moment        
+    1 O   0.66581  0.50000  0.66581   0.000 0.000 0.000  
+    2 O   0.33419  0.00000  0.83419   0.000 0.000 0.000  
+    3 O   0.33419  0.50000  0.33419   0.000  0.000  0.000  
+    4 O   0.66581  0.00000  0.16581   0.000 0.000  0.000  
+    5 Cu  0.00000  0.00000  0.00000    0.437 0.000  0.462  
+    6 Cu  0.50000  0.00000  0.50000   -0.488 0.000 -0.462  
+    7 Pb  0.75862  0.50862  0.25000   0.000 0.000 0.000  
+    8 Pb  0.24138  0.49138  0.75000   0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 74.558  Im'm'a                     
+Origin at   -0.00000   0.00000  -0.00000
+Vectors a,b,c:
+   0.00000   1.00000   1.00000
+  -1.00000   0.00000  -1.00000
+  -1.00000  -1.00000   0.00000
+Values of a,b,c,alpha,beta,gamma:
+   5.42490   8.81204   4.92387  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position g (O1), y =  0.41581, mx =  0.00047, mz =  0.00215
+    2   0.25000   0.41581   0.25000     1.00000     0.00047  -0.00000   0.00215
+    3   0.75000   0.41581   0.25000     1.00000    -0.00047   0.00000   0.00215
+    1   0.25000   0.58419   0.75000     1.00000    -0.00047  -0.00000   0.00215
+    4   0.25000   0.08419   0.25000     1.00000     0.00047   0.00000   0.00215
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00265, MAX magmoment shift = 0.00311
+Wyckoff position a (Cu1), my = -0.71090, mz =  0.02213
+    5   0.00000   0.00000   0.00000     1.00000     0.00000  -0.71090   0.02213
+    6   0.00000   0.50000   0.00000     1.00000     0.00000   0.71090   0.02213
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00055, MAX magmoment shift = 0.00065
+Wyckoff position e (Pb1), z = -0.49138, mz =  0.00064
+    8  -0.00000   0.25000   0.50862     1.00000     0.00000   0.00000   0.00064
+    7   0.50000   0.25000   0.99138     1.00000     0.00000   0.00000   0.00064
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00157, MAX magmoment shift = 0.00192
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     5.4249000000
+_cell_length_b     8.8120400000
+_cell_length_c     4.9238700000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       235.3828272829
+
+_space_group_magn.number_BNS "74.558"
+_space_group_magn.name_UNI "Im'm'a"
+_space_group_magn.name_BNS "Im'm'a"
+_space_group_magn.number_OG "74.5.654"
+_space_group_magn.name_OG "Im'm'a"
+_space_group_magn.point_group_number_Litvin "8.4.27"
+_space_group_magn.point_group_name_UNI "m'm'm"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y+1/2,z,+1 
+3 -x,-y,-z,+1 
+4 x,y+1/2,-z,+1 
+5 x,-y,-z,-1 
+6 -x,y+1/2,-z,-1 
+7 -x,y,z,-1 
+8 x,-y+1/2,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z+1/2,+1 
+
+loop_
+_atom_type_symbol
+O     
+Cu    
+Pb    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+O1  O    8 g  0.2500000000  0.4158099890  0.2500000000  1.0000000000 0,Dy,0 
+Cu1 Cu   4 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0  
+Pb1 Pb   4 e  0.0000000000  0.2500000000  0.5086200200  1.0000000000 0,0,Dz 
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Cu1          0.0000000000    -0.7108989569     0.0000000000 0,My,0
+
+# end of cif

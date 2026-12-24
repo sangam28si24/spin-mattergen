@@ -1,0 +1,159 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+  -0.05310   0.00000   9.81366
+   0.00000   7.09130   0.00000
+  -6.62710   0.00000  -9.81366
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   9.81380   7.09130  11.84172  90.00000 145.65908  90.00000
+Centering: P
+Number of atoms in unit cell:
+   20
+Type of each atom:
+6*Na 12*Cl 2*Ti 
+         Position                     Magnetic moment        
+    1 Na  0.50000  0.50000  0.50000    0.000  0.000  0.000  
+    2 Na  0.50000  0.00000  0.00000    0.000  0.000  0.000  
+    3 Na  0.27955  0.42021  0.02557    0.000  0.000  0.000  
+    4 Na  0.72045  0.92021  0.47443    0.000  0.000  0.000  
+    5 Na  0.72045  0.57979  0.97443    0.000  0.000  0.000  
+    6 Na  0.27955  0.07979  0.52557    0.000  0.000  0.000  
+    7 Cl  0.76921  0.29132  0.83864    0.000  0.000  0.000  
+    8 Cl  0.23079  0.79132  0.66136   0.000  0.000 0.000  
+    9 Cl  0.23079  0.70868  0.16136    0.000  0.000  0.000  
+   10 Cl  0.76921  0.20868  0.33864   0.000  0.000 0.000  
+   11 Cl  0.10223  0.04957  0.87184    0.000  0.000  0.000  
+   12 Cl  0.89777  0.54957  0.62816   0.000  0.000 0.000  
+   13 Cl  0.89777  0.95043  0.12816    0.000  0.000  0.000  
+   14 Cl  0.10223  0.45043  0.37184   0.000  0.000 0.000  
+   15 Cl  0.35882  0.17474  0.29867    0.000  0.000  0.000  
+   16 Cl  0.64118  0.67474  0.20133   0.000  0.000 0.000  
+   17 Cl  0.64118  0.82526  0.70133    0.000  0.000  0.000  
+   18 Cl  0.35882  0.32526  0.79867   0.000  0.000 0.000  
+   19 Ti  0.00000  0.00000  0.00000   -1.399 0.000 -1.664  
+   20 Ti  0.00000  0.50000  0.50000    1.401 0.000  1.666  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 14.75   P2_1/c.1                   
+Origin at    0.50000   0.50000   0.50000
+Vectors a,b,c:
+   1.00000   0.00000   1.00000
+  -0.00000  -1.00000   0.00000
+   0.00000  -0.00000  -1.00000
+Values of a,b,c,alpha,beta,gamma:
+   6.68020   7.09130  11.84172  90.00000 124.03092  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position a (Na1), mx =  0.00000, my =  0.00000, mz =  0.00000
+    1   0.00000   0.00000   0.00000     1.00000     0.00000   0.00000   0.00000
+    2   0.00000   0.50000   0.50000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (Na2), x = -0.22045, y =  0.07979, z =  0.25398, mx =  0.00000, my =  0.00000, mz =  0.00000
+    3   0.77955   0.07979   0.25398     1.00000     0.00000   0.00000   0.00000
+    5   0.22045   0.92021   0.74602     1.00000     0.00000   0.00000   0.00000
+    4   0.22045   0.57979   0.24602     1.00000     0.00000   0.00000   0.00000
+    6   0.77955   0.42021   0.75398     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (Cl1), x =  0.26921, y =  0.20868, z = -0.06943, mx =  0.00613, my =  0.00000, mz = -0.00014
+    7   0.26921   0.20868   0.93057     1.00000     0.00613   0.00000  -0.00014
+    9   0.73079   0.79132   0.06943     1.00000     0.00613   0.00000  -0.00014
+    8   0.73079   0.70868   0.56943     1.00000    -0.00613   0.00000   0.00014
+   10   0.26921   0.29132   0.43057     1.00000    -0.00613   0.00000   0.00014
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (Cl2), x = -0.39777, y =  0.45043, z =  0.23039, mx =  0.00613, my =  0.00000, mz = -0.00014
+   11   0.60223   0.45043   0.23039     1.00000     0.00613   0.00000  -0.00014
+   13   0.39777   0.54957   0.76961     1.00000     0.00613   0.00000  -0.00014
+   12   0.39777   0.95043   0.26961     1.00000    -0.00613   0.00000   0.00014
+   14   0.60223   0.04957   0.73039     1.00000    -0.00613   0.00000   0.00014
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (Cl3), x = -0.14118, y =  0.32526, z =  0.06015, mx =  0.00204, my =  0.00000, mz = -0.00038
+   15   0.85882   0.32526   0.06015     1.00000     0.00204   0.00000  -0.00038
+   17   0.14118   0.67474   0.93985     1.00000     0.00204   0.00000  -0.00038
+   16   0.14118   0.82526   0.43985     1.00000    -0.00204   0.00000   0.00038
+   18   0.85882   0.17474   0.56015     1.00000    -0.00204   0.00000   0.00038
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position d (Ti1), mx =  0.95297, my =  0.02000, mz =  0.02430
+   20   0.50000   0.00000   0.50000     1.00000     0.95297   0.02000   0.02430
+   19   0.50000   0.50000   0.00000     1.00000    -0.95297   0.02000  -0.02430
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00059, MAX magmoment shift = 0.00059
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     6.6802000000
+_cell_length_b     7.0913000000
+_cell_length_c     11.8417202519
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   124.0309176660
+_cell_angle_gamma  90.0000000000
+_cell_volume       464.8856815680
+
+_space_group_magn.number_BNS "14.75"
+_space_group_magn.name_UNI "P2_1/c.1"
+_space_group_magn.name_BNS "P2_1/c"
+_space_group_magn.number_OG "14.1.86"
+_space_group_magn.name_OG "P2_1/c"
+_space_group_magn.point_group_number_Litvin "5.1.12"
+_space_group_magn.point_group_name_UNI "2/m.1"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,y+1/2,-z+1/2,+1 
+3 -x,-y,-z,+1 
+4 x,-y+1/2,z+1/2,+1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+
+loop_
+_atom_type_symbol
+Na    
+Cl    
+Ti    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+Na1 Na   2 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0    
+Na2 Na   4 e  0.7795500010  0.0797899980  0.2539800121  1.0000000000 Dx,Dy,Dz 
+Cl1 Cl   4 e  0.2692099810  0.2086799890 -0.0694300085  1.0000000000 Dx,Dy,Dz 
+Cl2 Cl   4 e  0.6022300050  0.4504299890  0.2303899898  1.0000000000 Dx,Dy,Dz 
+Cl3 Cl   4 e  0.8588200063  0.3252599947  0.0601500124  1.0000000000 Dx,Dy,Dz 
+Ti1 Ti   2 d  0.5000000000  0.0000000000  0.5000000000  1.0000000000 0,0,0    
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ti1          0.9529723451     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

@@ -1,0 +1,72 @@
+data_anyt.am-1-28_MnSiN2
+_chemical_formula_structural  'MnSiN2'
+_chemical_formula_sum         'Mn4 N8 Si4'
+
+_cell_length_a    5.24800000
+_cell_length_b    6.51100000
+_cell_length_c    5.07000000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      173.240521
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Mn1      Mn    0.07200000  0.62800000  0.99500000  1.0000
+Mn2      Mn    0.57200000  0.87200000  0.99500000  1.0000
+Mn3      Mn    0.92800000  0.37200000  0.49500000  1.0000
+Mn4      Mn    0.42800000  0.12800000  0.49500000  1.0000
+Si1      Si    0.07100000  0.13000000  0.00000000  1.0000
+Si2      Si    0.57100000  0.37000000  0.00000000  1.0000
+Si3      Si    0.92900000  0.87000000  0.50000000  1.0000
+Si4      Si    0.42900000  0.63000000  0.50000000  1.0000
+N1       N     0.05500000  0.08200000  0.35100000  1.0000
+N2       N     0.55500000  0.41800000  0.35100000  1.0000
+N3       N     0.94500000  0.91800000  0.85100000  1.0000
+N4       N     0.44500000  0.58200000  0.85100000  1.0000
+N5       N     0.10200000  0.65500000  0.41000000  1.0000
+N6       N     0.60200000  0.84500000  0.41000000  1.0000
+N7       N     0.89800000  0.34500000  0.91000000  1.0000
+N8       N     0.39800000  0.15500000  0.91000000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Mn1        0.000000   0.000000   4.453000 mx,my,mz
+Mn2        0.000000   0.000000  -4.452000 mx,my,mz
+Mn3        0.000000   0.000000  -4.450000 mx,my,mz
+Mn4        0.000000   0.000000   4.449000 mx,my,mz
+Si1        0.000000   0.000000   0.003000 mx,my,mz
+Si2        0.000000   0.000000  -0.003000 mx,my,mz
+Si3        0.000000   0.000000  -0.002000 mx,my,mz
+Si4        0.000000   0.000000   0.001000 mx,my,mz
+N1         0.000000   0.000000   0.012000 mx,my,mz
+N2         0.000000   0.000000  -0.010000 mx,my,mz
+N3         0.000000   0.000000  -0.012000 mx,my,mz
+N4         0.000000   0.000000   0.011000 mx,my,mz
+N5         0.000000   0.000000   0.016000 mx,my,mz
+N6         0.000000   0.000000  -0.014000 mx,my,mz
+N7         0.000000   0.000000  -0.013000 mx,my,mz
+N8         0.000000   0.000000   0.012000 mx,my,mz

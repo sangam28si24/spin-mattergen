@@ -1,0 +1,149 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   5.40700   0.00000   0.00000
+  -2.70350   4.68260   0.00000
+   0.00000   0.00000   7.70300
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   5.40700   5.40700   7.70300  90.00000  90.00000 120.00000
+Centering: P
+Number of atoms in unit cell:
+   14
+Type of each atom:
+8*O Ca 4*Fe Ba 
+         Position                     Magnetic moment        
+    1 O   0.33333  0.66667  0.00000    0.000  0.000  0.000  
+    2 O   0.66667  0.33333  0.00000    0.000  0.000  0.000  
+    3 O   0.32970  0.00000  0.30920    0.000  0.000  0.000  
+    4 O   0.00000  0.32970  0.30920    0.000  0.000  0.000  
+    5 O   0.67030  0.67030  0.30920    0.000  0.000  0.000  
+    6 O   0.00000  0.67030  0.69080    0.000  0.000  0.000  
+    7 O   0.67030  0.00000  0.69080    0.000  0.000  0.000  
+    8 O   0.32970  0.32970  0.69080    0.000  0.000  0.000  
+    9 Ca  0.00000  0.00000  0.50000    0.000  0.000  0.000  
+   10 Fe  0.33333  0.66667  0.23640    2.209 -2.215  0.000  
+   11 Fe  0.66667  0.33333  0.76360    2.209 -2.215  0.000  
+   12 Fe  0.33333  0.66667  0.76360   -2.215  2.209  0.000  
+   13 Fe  0.66667  0.33333  0.23640   -2.215  2.209  0.000  
+   14 Ba  0.00000  0.00000  0.00000    0.000  0.000  0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 12.62   C2'/m'                     
+Origin at    0.00000   0.00000  -0.00000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   5.40700   9.36520   7.70300  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position g (O1), y = -0.33333, mx =  0.00000, mz =  0.00000
+    1   0.00000   0.66667   0.00000     1.00000     0.00000   0.00000   0.00000
+    2   0.00000   0.33333   0.00000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position j (O2), x = -0.33515, y =  0.33515, z =  0.30920, mx =  0.00025, my =  0.00043, mz =  0.00000
+    3   0.66485   0.33515   0.30920     1.00000     0.00025   0.00043   0.00000
+    7   0.83515   0.16485   0.69080     1.00000     0.00025   0.00043   0.00000
+    6   0.33515   0.33515   0.69080     1.00000     0.00025  -0.00043   0.00000
+    4   0.16485   0.16485   0.30920     1.00000     0.00025  -0.00043   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00050, MAX magmoment shift = 0.00050
+Wyckoff position i (O3), x = -0.32970, z =  0.30920, mx =  0.00000, mz =  0.00000
+    5   0.17030   0.50000   0.30920     1.00000     0.00000   0.00000   0.00000
+    8   0.82970   0.50000   0.69080     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position c (Ca1), mx =  0.00000, mz =  0.00000
+    9   0.00000   0.00000   0.50000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position j (Fe1), x = -0.50000, y =  0.16667, z =  0.23640, mx = -0.00300, my = -3.83130, mz =  0.00000
+   10   0.00000   0.66667   0.23640     1.00000    -0.00300  -3.83130   0.00000
+   11   1.00000   0.33333   0.76360     1.00000    -0.00300  -3.83130   0.00000
+   12   1.00000   0.66667   0.76360     1.00000    -0.00300   3.83130   0.00000
+   13   0.00000   0.33333   0.23640     1.00000    -0.00300   3.83130   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position a (Ba1), mx =  0.00000, mz =  0.00000
+   14   0.00000   0.00000   0.00000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     5.4070000000
+_cell_length_b     9.3651987165
+_cell_length_c     7.7030000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       390.0616597354
+
+_space_group_magn.number_BNS "12.62"
+_space_group_magn.name_UNI "C2'/m'"
+_space_group_magn.name_BNS "C2'/m'"
+_space_group_magn.number_OG "12.5.70"
+_space_group_magn.name_OG "C2'/m'"
+_space_group_magn.point_group_number_Litvin "5.5.16"
+_space_group_magn.point_group_name_UNI "2'/m'"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,-z,+1 
+3 -x,y,-z,-1 
+4 x,-y,z,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+O     
+Ca    
+Fe    
+Ba    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+O1  O    4 g  0.0000000000  0.6666666716  0.0000000000  1.0000000000 0,Dy,0   
+O2  O    8 j  0.6648499965  0.3351500035  0.3091999888  1.0000000000 Dx,Dy,Dz 
+O3  O    4 i  0.6703000069  0.0000000000  0.3091999888  1.0000000000 Dx,0,Dz  
+Ca1 Ca   2 c  0.0000000000  0.0000000000  0.5000000000  1.0000000000 0,0,0    
+Fe1 Fe   8 j  0.5000000261  0.1666666604  0.2364000007  1.0000000000 Dx,Dy,Dz 
+Ba1 Ba   2 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0    
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1          0.0000000000    -3.8312963863     0.0000000000 0,My,0
+
+# end of cif

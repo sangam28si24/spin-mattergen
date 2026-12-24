@@ -1,0 +1,120 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   2.75700   0.00000   0.00000
+  -1.37850   2.38763   0.00000
+   0.00000   0.00000   4.42800
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   2.75700   2.75700   4.42800  90.00000  90.00000 120.00000
+Centering: P
+Number of atoms in unit cell:
+    4
+Type of each atom:
+2*N 2*Fe 
+         Position                     Magnetic moment        
+    1 N   0.33333  0.66667  0.25000    0.000 0.000  0.000  
+    2 N   0.66667  0.33333  0.75000    0.000 0.000  0.000  
+    3 Fe  0.00000  0.00000  0.00000    1.350  1.344 0.000  
+    4 Fe  0.00000  0.00000  0.50000   -1.343 -1.350 0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 63.457  Cmcm.1                     
+Origin at    0.00000   0.00000   0.00000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   2.75700   4.77526   4.42800  90.00000  90.00000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position c (N1), y = -0.33333
+    1   0.50000   0.16667   0.25000     1.00000    -0.00000   0.00000   0.00000
+    2   0.50000   0.83333   0.75000     1.00000    -0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00141, MAX magmoment shift = 0.00141
+Wyckoff position a (Fe1), mx =  1.34675
+    3   0.00000   0.00000   0.00000     1.00000     1.34675   0.00000   0.00000
+    4   0.00000   0.00000   0.50000     1.00000    -1.34675   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+    RMS magmoment shift = 0.00755, MAX magmoment shift = 0.00786
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     2.7570000000
+_cell_length_b     4.7752640765
+_cell_length_c     4.4280000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   90.0000000000
+_cell_angle_gamma  90.0000000000
+_cell_volume       58.2964047436
+
+_space_group_magn.number_BNS "63.457"
+_space_group_magn.name_UNI "Cmcm.1"
+_space_group_magn.name_BNS "Cmcm"
+_space_group_magn.number_OG "63.1.511"
+_space_group_magn.name_OG "Cmcm"
+_space_group_magn.point_group_number_Litvin "8.1.24"
+_space_group_magn.point_group_name_UNI "mmm.1"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 x,-y,-z,+1 
+3 -x,y,-z+1/2,+1 
+4 -x,-y,z+1/2,+1 
+5 -x,-y,-z,+1 
+6 -x,y,z,+1 
+7 x,-y,z+1/2,+1 
+8 x,y,-z+1/2,+1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+N     
+Fe    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+N1  N    4 c  0.0000000000  0.6666666716  0.2500000000  1.0000000000 0,Dy,0 
+Fe1 Fe   4 a  0.0000000000  0.0000000000  0.0000000000  1.0000000000 0,0,0  
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1          1.3467500000     0.0000000000     0.0000000000 Mx,0,0
+
+# end of cif

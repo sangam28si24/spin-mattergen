@@ -1,0 +1,55 @@
+data_anyt.am-1-176_Er5_In2Pd_2
+_chemical_formula_structural  'Er5(In2Pd)2'
+_chemical_formula_sum         'Er10 In8 Pd4'
+
+_cell_length_a    17.94230000
+_cell_length_b    7.91390000
+_cell_length_c    3.57195000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      507.193925
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Er1      Er    0.00000000  0.00000000  0.00000000  1.0000
+Er2      Er    0.50000000  0.50000000  0.00000000  1.0000
+Er3      Er    0.22141000  0.25092000  0.00000000  1.0000
+Er4      Er    0.72141000  0.24908000  0.00000000  1.0000
+Er5      Er    0.77859000  0.74908000  0.00000000  1.0000
+Er6      Er    0.27859000  0.75092000  0.00000000  1.0000
+Er7      Er    0.42397000  0.12283000  0.00000000  1.0000
+Er8      Er    0.92397000  0.37717000  0.00000000  1.0000
+Er9      Er    0.57603000  0.87717000  0.00000000  1.0000
+Er10     Er    0.07603000  0.62283000  0.00000000  1.0000
+In1      In    0.56675000  0.20622000  0.50000000  1.0000
+In2      In    0.06675000  0.29378000  0.50000000  1.0000
+In3      In    0.43325000  0.79378000  0.50000000  1.0000
+In4      In    0.93325000  0.70622000  0.50000000  1.0000
+In5      In    0.85696000  0.05900000  0.50000000  1.0000
+In6      In    0.35696000  0.44100000  0.50000000  1.0000
+In7      In    0.14304000  0.94100000  0.50000000  1.0000
+In8      In    0.64304000  0.55900000  0.50000000  1.0000
+Pd1      Pd    0.30442000  0.04361000  0.50000000  1.0000
+Pd2      Pd    0.80442000  0.45639000  0.50000000  1.0000
+Pd3      Pd    0.69558000  0.95639000  0.50000000  1.0000
+Pd4      Pd    0.19558000  0.54361000  0.50000000  1.0000

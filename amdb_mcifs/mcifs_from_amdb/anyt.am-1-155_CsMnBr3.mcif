@@ -1,0 +1,76 @@
+data_anyt.am-1-155_CsMnBr3
+_chemical_formula_structural  'CsMnBr3'
+_chemical_formula_sum         'Br18 Cs6 Mn6'
+
+_cell_length_a    13.17920000
+_cell_length_b    13.17920000
+_cell_length_c    6.52000000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000000
+_cell_volume      980.745501
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Cs1      Cs    0.33333333  0.00000000  0.75000000  1.0000
+Cs2      Cs    0.66666667  0.66666667  0.75000000  1.0000
+Cs3      Cs    0.00000000  0.33333333  0.75000000  1.0000
+Cs4      Cs    0.66666667  0.00000000  0.25000000  1.0000
+Cs5      Cs    0.33333333  0.33333333  0.25000000  1.0000
+Cs6      Cs    0.00000000  0.66666667  0.25000000  1.0000
+Mn1      Mn    0.00000000  0.00000000  0.00000000  1.0000
+Mn2      Mn    0.66666667  0.33333333  0.00000000  1.0000
+Mn3      Mn    0.33333333  0.66666667  0.00000000  1.0000
+Mn4      Mn    0.33333333  0.66666667  0.50000000  1.0000
+Mn5      Mn    0.00000000  0.00000000  0.50000000  1.0000
+Mn6      Mn    0.66666667  0.33333333  0.50000000  1.0000
+Br1      Br    0.33333333  0.82837000  0.25000000  1.0000
+Br2      Br    0.83829667  0.83829667  0.25000000  1.0000
+Br3      Br    0.82837000  0.33333333  0.25000000  1.0000
+Br4      Br    0.50496333  0.17163000  0.25000000  1.0000
+Br5      Br    0.49503667  0.66666667  0.25000000  1.0000
+Br6      Br    0.00000000  0.16170333  0.25000000  1.0000
+Br7      Br    0.17163000  0.50497000  0.25000000  1.0000
+Br8      Br    0.16169667  0.99999333  0.25000000  1.0000
+Br9      Br    0.66667333  0.49503667  0.25000000  1.0000
+Br10     Br    0.33333333  0.50497000  0.75000000  1.0000
+Br11     Br    0.16169667  0.16169667  0.75000000  1.0000
+Br12     Br    0.50497000  0.33333333  0.75000000  1.0000
+Br13     Br    0.82836333  0.49503000  0.75000000  1.0000
+Br14     Br    0.17163667  0.66666667  0.75000000  1.0000
+Br15     Br    0.00000000  0.83830333  0.75000000  1.0000
+Br16     Br    0.49503000  0.82837000  0.75000000  1.0000
+Br17     Br    0.83829667  0.99999333  0.75000000  1.0000
+Br18     Br    0.66667333  0.17163667  0.75000000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Mn1        0.000000   0.000000   4.578000 mx,my,mz
+Mn2        0.000000   0.000000   4.578000 mx,my,mz
+Mn3        0.000000   0.000000  -4.578000 mx,my,mz
+Mn4        0.000000   0.000000   4.578000 mx,my,mz
+Mn5        0.000000   0.000000  -4.578000 mx,my,mz
+Mn6        0.000000   0.000000  -4.578000 mx,my,mz

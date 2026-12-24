@@ -1,0 +1,80 @@
+data_anyt.am-1-139_Ba2NdRuO6
+_chemical_formula_structural  'Ba2NdRuO6'
+_chemical_formula_sum         'Ba4 Nd2 O12 Ru2'
+
+_cell_length_a    5.97150000
+_cell_length_b    5.97090000
+_cell_length_c    8.47610000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      302.217289
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ba1      Ba    0.01900000  0.00100000  0.24600000  1.0000
+Ba2      Ba    0.98100000  0.99900000  0.75400000  1.0000
+Ba3      Ba    0.48100000  0.50100000  0.25400000  1.0000
+Ba4      Ba    0.51900000  0.49900000  0.74600000  1.0000
+Nd1      Nd    0.50000000  0.00000000  0.00000000  1.0000
+Nd2      Nd    0.00000000  0.50000000  0.50000000  1.0000
+Ru1      Ru    0.50000000  0.00000000  0.50000000  1.0000
+Ru2      Ru    0.00000000  0.50000000  0.00000000  1.0000
+O1       O     0.21500000  0.25000000  0.00700000  1.0000
+O2       O     0.78500000  0.75000000  0.99300000  1.0000
+O3       O     0.28500000  0.75000000  0.49300000  1.0000
+O4       O     0.71500000  0.25000000  0.50700000  1.0000
+O5       O     0.21600000  0.74900000  0.00700000  1.0000
+O6       O     0.78400000  0.25100000  0.99300000  1.0000
+O7       O     0.28400000  0.24900000  0.49300000  1.0000
+O8       O     0.71600000  0.75100000  0.50700000  1.0000
+O9       O     0.97300000  0.48600000  0.23200000  1.0000
+O10      O     0.02700000  0.51400000  0.76800000  1.0000
+O11      O     0.52700000  0.98600000  0.26800000  1.0000
+O12      O     0.47300000  0.01400000  0.73200000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ba1        0.000000   0.000000  -0.007000 mx,my,mz
+Ba2        0.000000   0.000000  -0.007000 mx,my,mz
+Ba3        0.000000   0.000000   0.007000 mx,my,mz
+Ba4        0.000000   0.000000   0.007000 mx,my,mz
+Nd1        0.000000   0.000000  -0.003000 mx,my,mz
+Nd2        0.000000   0.000000   0.003000 mx,my,mz
+Ru1        0.000000   0.000000   2.012000 mx,my,mz
+Ru2        0.000000   0.000000  -2.012000 mx,my,mz
+O1         0.000000   0.000000  -0.083000 mx,my,mz
+O2         0.000000   0.000000  -0.083000 mx,my,mz
+O3         0.000000   0.000000   0.088000 mx,my,mz
+O4         0.000000   0.000000   0.088000 mx,my,mz
+O5         0.000000   0.000000  -0.087000 mx,my,mz
+O6         0.000000   0.000000  -0.087000 mx,my,mz
+O7         0.000000   0.000000   0.083000 mx,my,mz
+O8         0.000000   0.000000   0.083000 mx,my,mz
+O9         0.000000   0.000000  -0.081000 mx,my,mz
+O10        0.000000   0.000000  -0.081000 mx,my,mz
+O11        0.000000   0.000000   0.082000 mx,my,mz
+O12        0.000000   0.000000   0.082000 mx,my,mz

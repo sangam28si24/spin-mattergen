@@ -1,0 +1,84 @@
+data_anyt.am-1-147_BaCuF4
+_chemical_formula_structural  'BaCuF4'
+_chemical_formula_sum         'Ba4 Cu4 F16'
+
+_cell_length_a    4.47600000
+_cell_length_b    13.97200000
+_cell_length_c    5.55100000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      347.152168
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ba1      Ba    0.00000000  0.13700000  0.00000000  1.0000
+Ba2      Ba    0.50000000  0.63700000  0.00000000  1.0000
+Ba3      Ba    0.00000000  0.86300000  0.50000000  1.0000
+Ba4      Ba    0.50000000  0.36300000  0.50000000  1.0000
+Cu1      Cu    0.00000000  0.40740000  0.02390000  1.0000
+Cu2      Cu    0.50000000  0.90740000  0.02390000  1.0000
+Cu3      Cu    0.00000000  0.59260000  0.52390000  1.0000
+Cu4      Cu    0.50000000  0.09260000  0.52390000  1.0000
+F1       F     0.00000000  0.48120000  0.33650000  1.0000
+F2       F     0.50000000  0.98120000  0.33650000  1.0000
+F3       F     0.00000000  0.51880000  0.83650000  1.0000
+F4       F     0.50000000  0.01880000  0.83650000  1.0000
+F5       F     0.00000000  0.30200000  0.24270000  1.0000
+F6       F     0.50000000  0.80200000  0.24270000  1.0000
+F7       F     0.00000000  0.69800000  0.74270000  1.0000
+F8       F     0.50000000  0.19800000  0.74270000  1.0000
+F9       F     0.00000000  0.32910000  0.75500000  1.0000
+F10      F     0.50000000  0.82910000  0.75500000  1.0000
+F11      F     0.00000000  0.67090000  0.25500000  1.0000
+F12      F     0.50000000  0.17090000  0.25500000  1.0000
+F13      F     0.00000000  0.93210000  0.03500000  1.0000
+F14      F     0.50000000  0.43210000  0.03500000  1.0000
+F15      F     0.00000000  0.06790000  0.53500000  1.0000
+F16      F     0.50000000  0.56790000  0.53500000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Cu1        0.000000   0.000000   0.794000 mx,my,mz
+Cu2        0.000000   0.000000   0.794000 mx,my,mz
+Cu3        0.000000   0.000000  -0.794000 mx,my,mz
+Cu4        0.000000   0.000000  -0.794000 mx,my,mz
+F1         0.000000   0.000000  -0.012000 mx,my,mz
+F2         0.000000   0.000000  -0.012000 mx,my,mz
+F3         0.000000   0.000000   0.012000 mx,my,mz
+F4         0.000000   0.000000   0.012000 mx,my,mz
+F5         0.000000   0.000000   0.048000 mx,my,mz
+F6         0.000000   0.000000   0.048000 mx,my,mz
+F7         0.000000   0.000000  -0.048000 mx,my,mz
+F8         0.000000   0.000000  -0.048000 mx,my,mz
+F9         0.000000   0.000000   0.054000 mx,my,mz
+F10        0.000000   0.000000   0.054000 mx,my,mz
+F11        0.000000   0.000000  -0.054000 mx,my,mz
+F12        0.000000   0.000000  -0.054000 mx,my,mz
+F13        0.000000   0.000000  -0.003000 mx,my,mz
+F14        0.000000   0.000000  -0.003000 mx,my,mz
+F15        0.000000   0.000000   0.003000 mx,my,mz
+F16        0.000000   0.000000   0.003000 mx,my,mz

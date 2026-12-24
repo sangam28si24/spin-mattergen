@@ -1,0 +1,80 @@
+data_anyt.am-1-137_Sr2ScOsO6
+_chemical_formula_structural  'Sr2ScOsO6'
+_chemical_formula_sum         'O12 Os2 Sc2 Sr4'
+
+_cell_length_a    5.63980000
+_cell_length_b    5.63730000
+_cell_length_c    7.98840000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.220000
+_cell_angle_gamma 90.000000
+_cell_volume      253.975282
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sr1      Sr    0.00400000  0.98580000  0.25060000  1.0000
+Sr2      Sr    0.49600000  0.48580000  0.24940000  1.0000
+Sr3      Sr    0.99600000  0.01420000  0.74940000  1.0000
+Sr4      Sr    0.50400000  0.51420000  0.75060000  1.0000
+Sc1      Sc    0.50000000  0.00000000  0.00000000  1.0000
+Sc2      Sc    0.00000000  0.50000000  0.50000000  1.0000
+Os1      Os    0.50000000  0.00000000  0.50000000  1.0000
+Os2      Os    0.00000000  0.50000000  0.00000000  1.0000
+O1       O     0.22020000  0.22950000  0.02700000  1.0000
+O2       O     0.27980000  0.72950000  0.47300000  1.0000
+O3       O     0.77980000  0.77050000  0.97300000  1.0000
+O4       O     0.72020000  0.27050000  0.52700000  1.0000
+O5       O     0.24500000  0.23300000  0.47570000  1.0000
+O6       O     0.25500000  0.73300000  0.02430000  1.0000
+O7       O     0.75500000  0.76700000  0.52430000  1.0000
+O8       O     0.74500000  0.26700000  0.97570000  1.0000
+O9       O     0.54430000  0.00600000  0.25580000  1.0000
+O10      O     0.95570000  0.50600000  0.24420000  1.0000
+O11      O     0.45570000  0.99400000  0.74420000  1.0000
+O12      O     0.04430000  0.49400000  0.75580000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Sr1        0.000000   0.000000  -0.001000 mx,my,mz
+Sr2        0.000000   0.000000   0.001000 mx,my,mz
+Sr3        0.000000   0.000000  -0.001000 mx,my,mz
+Sr4        0.000000   0.000000   0.001000 mx,my,mz
+Sc1        0.000000   0.000000  -0.008000 mx,my,mz
+Sc2        0.000000   0.000000   0.008000 mx,my,mz
+Os1        0.000000   0.000000   1.750000 mx,my,mz
+Os2        0.000000   0.000000  -1.751000 mx,my,mz
+O1         0.000000   0.000000  -0.086000 mx,my,mz
+O2         0.000000   0.000000   0.091000 mx,my,mz
+O3         0.000000   0.000000  -0.086000 mx,my,mz
+O4         0.000000   0.000000   0.091000 mx,my,mz
+O5         0.000000   0.000000   0.094000 mx,my,mz
+O6         0.000000   0.000000  -0.100000 mx,my,mz
+O7         0.000000   0.000000   0.094000 mx,my,mz
+O8         0.000000   0.000000  -0.100000 mx,my,mz
+O9         0.000000   0.000000   0.081000 mx,my,mz
+O10        0.000000   0.000000  -0.082000 mx,my,mz
+O11        0.000000   0.000000   0.081000 mx,my,mz
+O12        0.000000   0.000000  -0.082000 mx,my,mz

@@ -1,0 +1,156 @@
+FINDSYM, Version 7.1.6, Oct 2023
+Written by Harold T. Stokes, Branton J. Campbell, and Dorian M. Hatch
+Brigham Young University
+
+Lattice vectors in cartesian coordinates:
+   3.35400  -3.88050   0.00000
+   3.35400   3.88050   0.00000
+  -3.12911   0.00000   6.68600
+Lattice parameters, a,b,c,alpha,beta,gamma:
+   5.12909   5.12909   7.38200 106.09223 106.09223  98.32487
+Centering: P
+Number of atoms in unit cell:
+   18
+Type of each atom:
+4*H 10*O 2*P 2*Fe 
+         Position                     Magnetic moment        
+    1 H   0.36300  0.44900  0.29500    0.000 0.000  0.000  
+    2 H   0.55100  0.63700  0.20500   0.000  0.000  0.000  
+    3 H   0.63700  0.55100  0.70500    0.000 0.000  0.000  
+    4 H   0.44900  0.36300  0.79500   0.000  0.000  0.000  
+    5 O   0.83700  0.23300  0.09800   0.000  0.000  0.000  
+    6 O   0.76700  0.16300  0.40200    0.000 0.000  0.000  
+    7 O   0.16300  0.76700  0.90200   0.000  0.000  0.000  
+    8 O   0.23300  0.83700  0.59800    0.000 0.000  0.000  
+    9 O   0.38600  0.61400  0.25000    0.000  0.000  0.000  
+   10 O   0.61400  0.38600  0.75000    0.000  0.000  0.000  
+   11 O   0.23500  0.17500  0.34800    0.000 0.000  0.000  
+   12 O   0.82500  0.76500  0.15200   0.000  0.000  0.000  
+   13 O   0.76500  0.82500  0.65200    0.000 0.000  0.000  
+   14 O   0.17500  0.23500  0.84800   0.000  0.000  0.000  
+   15 P   0.91000  0.09000  0.25000    0.000  0.000  0.000  
+   16 P   0.09000  0.91000  0.75000    0.000  0.000  0.000  
+   17 Fe  0.00000  0.50000  0.00000   -2.866  2.866 0.000  
+   18 Fe  0.50000  0.00000  0.50000    2.866 -2.866 0.000  
+
+Tolerance of lattice:   0.00001
+Tolerance of atomic position:   0.00100
+Tolerance of occupation:   0.00100
+Tolerance of magnetic moment:   0.20000
+------------------------------------------
+Magnetic Space Group: 15.89   C2'/c'                     
+Origin at   -0.00000   0.00000   0.50000
+Vectors a,b,c:
+   1.00000   1.00000   0.00000
+  -1.00000   1.00000   0.00000
+   0.00000   0.00000   1.00000
+Values of a,b,c,alpha,beta,gamma:
+   6.70800   7.76100   7.38200  90.00000 115.08000  90.00000
+Ratio of new/old primtive cell volumes = 1
+Atomic positions, occupancies, and magnetic moments in terms of a,b,c:
+Wyckoff position f (H1), x =  0.40600, y =  0.04300, z = -0.20500, mx =  0.00000, my = -0.00151, mz =  0.00000
+    1   0.90600   0.54300   0.79500     1.00000     0.00000  -0.00151   0.00000
+    3   0.09400   0.45700   0.20500     1.00000     0.00000  -0.00151   0.00000
+    2   0.09400   0.54300   0.70500     1.00000     0.00000   0.00151   0.00000
+    4   0.90600   0.45700   0.29500     1.00000     0.00000   0.00151   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position f (O1), x =  0.03500, y =  0.19800, z = -0.40200, mx =  0.00000, my =  0.08322, mz =  0.00000
+    5   0.03500   0.19800   0.59800     1.00000     0.00000   0.08322   0.00000
+    7   0.96500   0.80200   0.40200     1.00000     0.00000   0.08322   0.00000
+    6   0.96500   0.19800   0.90200     1.00000     0.00000  -0.08322   0.00000
+    8   0.03500   0.80200   0.09800     1.00000     0.00000  -0.08322   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (O2), y =  0.38600, mx =  0.00000, mz =  0.00000
+   10   0.00000   0.38600   0.25000     1.00000     0.00000   0.00000   0.00000
+    9   0.00000   0.61400   0.75000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position f (O3), x = -0.29500, y =  0.47000, z = -0.15200, mx =  0.00000, my = -0.08474, mz =  0.00000
+   11   0.70500   0.47000   0.84800     1.00000     0.00000  -0.08474   0.00000
+   13   0.29500   0.53000   0.15200     1.00000     0.00000  -0.08474   0.00000
+   12   0.29500   0.47000   0.65200     1.00000     0.00000   0.08474   0.00000
+   14   0.70500   0.53000   0.34800     1.00000     0.00000   0.08474   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position e (P1), y = -0.09000, mx =  0.00000, mz =  0.00000
+   16   0.00000   0.91000   0.25000     1.00000     0.00000   0.00000   0.00000
+   15   0.00000   0.09000   0.75000     1.00000     0.00000   0.00000   0.00000
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+Wyckoff position d (Fe1), mx = -0.00000, my =  4.33664, mz = -0.00200
+   17   0.25000   0.25000   0.50000     1.00000    -0.00000   4.33664  -0.00200
+   18   0.75000   0.25000   0.00000     1.00000    -0.00000  -4.33664  -0.00200
+    RMS position shift  = 0.00000, MAX position shift  = 0.00000
+------------------------------------------
+# CIF file created by FINDSYM, version 7.1.3
+
+data_findsym-output
+_audit_creation_method FINDSYM
+
+_cell_length_a     6.7080000000
+_cell_length_b     7.7610000000
+_cell_length_c     7.3820000000
+_cell_angle_alpha  90.0000000000
+_cell_angle_beta   115.0800000003
+_cell_angle_gamma  90.0000000000
+_cell_volume       348.0785090436
+
+_space_group_magn.number_BNS "15.89"
+_space_group_magn.name_UNI "C2'/c'"
+_space_group_magn.name_BNS "C2'/c'"
+_space_group_magn.number_OG "15.5.96"
+_space_group_magn.name_OG "C2'/c'"
+_space_group_magn.point_group_number_Litvin "5.5.16"
+_space_group_magn.point_group_name_UNI "2'/m'"
+
+loop_
+_space_group_magn_transforms.id
+_space_group_magn_transforms.Pp_abc
+_space_group_magn_transforms.source
+1 a,b,c;0,0,0 "BNS"
+2 a,b,c;0,0,0 "OG"
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1 
+2 -x,-y,-z,+1 
+3 -x,y,-z+1/2,-1 
+4 x,-y,z+1/2,-1 
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1 
+2 x+1/2,y+1/2,z,+1 
+
+loop_
+_atom_type_symbol
+H     
+O     
+P     
+Fe    
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_fract_symmform
+H1  H    8 f  0.4060000107  0.0429999903  0.7950000055  1.0000000000 Dx,Dy,Dz 
+O1  O    8 f  0.0350000188  0.1980000064  0.5979999919  1.0000000000 Dx,Dy,Dz 
+O2  O    4 e  0.0000000000  0.3859999999  0.2500000000  1.0000000000 0,Dy,0   
+O3  O    8 f  0.7049999852  0.4700000379  0.8479999937  1.0000000000 Dx,Dy,Dz 
+P1  P    4 e  0.0000000000 -0.0900000110  0.2500000000  1.0000000000 0,Dy,0   
+Fe1 Fe   4 d  0.2500000000  0.2500000000  0.5000000000  1.0000000000 0,0,0    
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Fe1          0.0000000000     4.3366391432     0.0000000000 0,My,0
+
+# end of cif

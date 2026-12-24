@@ -1,0 +1,76 @@
+data_anyt.am-1-65_YVO3
+_chemical_formula_structural  'YVO3'
+_chemical_formula_sum         'O12 V4 Y4'
+
+_cell_length_a    5.27650000
+_cell_length_b    5.62400000
+_cell_length_c    7.53980000
+_cell_angle_alpha 89.980000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      223.743823
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Y1       Y     0.97980000  0.07130000  0.25000000  1.0000
+Y2       Y     0.02020000  0.92870000  0.75000000  1.0000
+Y3       Y     0.47980000  0.42870000  0.75000000  1.0000
+Y4       Y     0.52020000  0.57130000  0.25000000  1.0000
+V1       V     0.00000000  0.50000000  0.00000000  1.0000
+V2       V     0.50000000  0.00000000  0.00000000  1.0000
+V3       V     0.00000000  0.50000000  0.50000000  1.0000
+V4       V     0.50000000  0.00000000  0.50000000  1.0000
+O1       O     0.11060000  0.46200000  0.25070000  1.0000
+O2       O     0.88940000  0.53800000  0.74930000  1.0000
+O3       O     0.61060000  0.03800000  0.74930000  1.0000
+O4       O     0.38940000  0.96200000  0.25070000  1.0000
+O5       O     0.69380000  0.31100000  0.05450000  1.0000
+O6       O     0.30620000  0.68900000  0.94550000  1.0000
+O7       O     0.19380000  0.18900000  0.94550000  1.0000
+O8       O     0.80620000  0.81100000  0.05450000  1.0000
+O9       O     0.31240000  0.70260000  0.55790000  1.0000
+O10      O     0.68760000  0.29740000  0.44210000  1.0000
+O11      O     0.81240000  0.79740000  0.44210000  1.0000
+O12      O     0.18760000  0.20260000  0.55790000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Y1         0.000000   0.000000  -0.003000 mx,my,mz
+Y2         0.000000   0.000000  -0.003000 mx,my,mz
+Y3         0.000000   0.000000   0.003000 mx,my,mz
+Y4         0.000000   0.000000   0.003000 mx,my,mz
+V1         0.000000   0.000000   1.830000 mx,my,mz
+V2         0.000000   0.000000  -1.830000 mx,my,mz
+V3         0.000000   0.000000   1.827000 mx,my,mz
+V4         0.000000   0.000000  -1.827000 mx,my,mz
+O1         0.000000   0.000000  -0.004000 mx,my,mz
+O2         0.000000   0.000000  -0.004000 mx,my,mz
+O3         0.000000   0.000000   0.004000 mx,my,mz
+O4         0.000000   0.000000   0.004000 mx,my,mz
+O9         0.000000   0.000000   0.010000 mx,my,mz
+O10        0.000000   0.000000   0.010000 mx,my,mz
+O11        0.000000   0.000000  -0.010000 mx,my,mz
+O12        0.000000   0.000000  -0.010000 mx,my,mz

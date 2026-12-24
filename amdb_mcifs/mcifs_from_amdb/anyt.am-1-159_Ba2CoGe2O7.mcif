@@ -1,0 +1,74 @@
+data_anyt.am-1-159_Ba2CoGe2O7
+_chemical_formula_structural  'Ba2CoGe2O7'
+_chemical_formula_sum         'Ba4 Co2 Ge4 O14'
+
+_cell_length_a    8.46600000
+_cell_length_b    8.46600000
+_cell_length_c    5.44500000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      390.260334
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ba1      Ba    0.83464000  0.33466000  0.50765000  1.0000
+Ba2      Ba    0.16536000  0.66534000  0.50765000  1.0000
+Ba3      Ba    0.33464000  0.16536000  0.49235000  1.0000
+Ba4      Ba    0.66536000  0.83464000  0.49235000  1.0000
+Co1      Co    0.00000000  0.00000000  0.00000000  1.0000
+Co2      Co    0.50000000  0.50000000  0.00000000  1.0000
+Ge1      Ge    0.64073000  0.14073000  0.95981000  1.0000
+Ge2      Ge    0.35927000  0.85927000  0.95981000  1.0000
+Ge3      Ge    0.14073000  0.35927000  0.04019000  1.0000
+Ge4      Ge    0.85927000  0.64073000  0.04019000  1.0000
+O1       O     0.00000000  0.50000000  0.15942000  1.0000
+O2       O     0.50000000  0.00000000  0.84058000  1.0000
+O3       O     0.63791000  0.13793000  0.27045000  1.0000
+O4       O     0.36209000  0.86207000  0.27045000  1.0000
+O5       O     0.13791000  0.36209000  0.72955000  1.0000
+O6       O     0.86209000  0.63791000  0.72955000  1.0000
+O7       O     0.07906000  0.18446000  0.18857000  1.0000
+O8       O     0.68446000  0.57906000  0.18857000  1.0000
+O9       O     0.92094000  0.81554000  0.18857000  1.0000
+O10      O     0.31554000  0.42094000  0.18857000  1.0000
+O11      O     0.18446000  0.92094000  0.81143000  1.0000
+O12      O     0.42094000  0.68446000  0.81143000  1.0000
+O13      O     0.81554000  0.07906000  0.81143000  1.0000
+O14      O     0.57906000  0.31554000  0.81143000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Co1        0.000000   0.000000   2.702000 mx,my,mz
+Co2        0.000000   0.000000  -2.702000 mx,my,mz
+O7         0.000000   0.000000   0.036000 mx,my,mz
+O8         0.000000   0.000000  -0.036000 mx,my,mz
+O9         0.000000   0.000000   0.036000 mx,my,mz
+O10        0.000000   0.000000  -0.036000 mx,my,mz
+O11        0.000000   0.000000   0.036000 mx,my,mz
+O12        0.000000   0.000000  -0.036000 mx,my,mz
+O13        0.000000   0.000000   0.036000 mx,my,mz
+O14        0.000000   0.000000  -0.036000 mx,my,mz

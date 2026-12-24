@@ -1,0 +1,72 @@
+data_anyt.am-1-13_MnGeN2
+_chemical_formula_structural  'MnGeN2'
+_chemical_formula_sum         'Ge4 Mn4 N8'
+
+_cell_length_a    5.48600000
+_cell_length_b    6.67500000
+_cell_length_c    5.24600000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_cell_volume      192.103536
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Mn1      Mn    0.07600000  0.61500000  0.00000000  1.0000
+Mn2      Mn    0.57600000  0.88500000  0.00000000  1.0000
+Mn3      Mn    0.92400000  0.38500000  0.50000000  1.0000
+Mn4      Mn    0.42400000  0.11500000  0.50000000  1.0000
+Ge1      Ge    0.07600000  0.11700000  0.99200000  1.0000
+Ge2      Ge    0.57600000  0.38300000  0.99200000  1.0000
+Ge3      Ge    0.92400000  0.88300000  0.49200000  1.0000
+Ge4      Ge    0.42400000  0.61700000  0.49200000  1.0000
+N1       N     0.06300000  0.11300000  0.35600000  1.0000
+N2       N     0.56300000  0.38700000  0.35600000  1.0000
+N3       N     0.93700000  0.88700000  0.85600000  1.0000
+N4       N     0.43700000  0.61300000  0.85600000  1.0000
+N5       N     0.09800000  0.64200000  0.40500000  1.0000
+N6       N     0.59800000  0.85800000  0.40500000  1.0000
+N7       N     0.90200000  0.35800000  0.90500000  1.0000
+N8       N     0.40200000  0.14200000  0.90500000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Mn1        0.000000   0.000000   4.441000 mx,my,mz
+Mn2        0.000000   0.000000  -4.440000 mx,my,mz
+Mn3        0.000000   0.000000  -4.439000 mx,my,mz
+Mn4        0.000000   0.000000   4.438000 mx,my,mz
+Ge1        0.000000   0.000000   0.004000 mx,my,mz
+Ge2        0.000000   0.000000  -0.003000 mx,my,mz
+Ge3        0.000000   0.000000  -0.003000 mx,my,mz
+Ge4        0.000000   0.000000   0.001000 mx,my,mz
+N1         0.000000   0.000000   0.002000 mx,my,mz
+N2         0.000000   0.000000  -0.001000 mx,my,mz
+N3         0.000000   0.000000  -0.004000 mx,my,mz
+N4         0.000000   0.000000   0.003000 mx,my,mz
+N5         0.000000   0.000000   0.010000 mx,my,mz
+N6         0.000000   0.000000  -0.008000 mx,my,mz
+N7         0.000000   0.000000  -0.006000 mx,my,mz
+N8         0.000000   0.000000   0.005000 mx,my,mz

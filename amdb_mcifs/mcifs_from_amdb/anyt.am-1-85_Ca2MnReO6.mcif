@@ -1,0 +1,80 @@
+data_anyt.am-1-85_Ca2MnReO6
+_chemical_formula_structural  'Ca2MnReO6'
+_chemical_formula_sum         'Ca4 Mn2 O12 Re2'
+
+_cell_length_a    5.42500000
+_cell_length_b    5.64480000
+_cell_length_c    7.71650000
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.280000
+_cell_angle_gamma 90.000000
+_cell_volume      236.299866
+
+_space_group_magn.number_BNS  1.1
+_space_group_magn.name_BNS    'P 1'
+_space_group_magn.transforms_Pp_abc  'a,b,c;0,0,0'
+
+loop_
+_space_group_symop_magn_operation.id
+_space_group_symop_magn_operation.xyz
+1 x,y,z,+1
+
+loop_
+_space_group_symop_magn_centering.id
+_space_group_symop_magn_centering.xyz
+1 x,y,z,+1
+
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ca1      Ca    0.48730000  0.55544000  0.25310000  1.0000
+Ca2      Ca    0.01270000  0.05544000  0.24690000  1.0000
+Ca3      Ca    0.51270000  0.44456000  0.74690000  1.0000
+Ca4      Ca    0.98730000  0.94456000  0.75310000  1.0000
+Mn1      Mn    0.50000000  0.00000000  0.50000000  1.0000
+Mn2      Mn    0.00000000  0.50000000  0.00000000  1.0000
+Re1      Re    0.50000000  0.00000000  0.00000000  1.0000
+Re2      Re    0.00000000  0.50000000  0.50000000  1.0000
+O1       O     0.31820000  0.28110000  0.05630000  1.0000
+O2       O     0.18180000  0.78110000  0.44370000  1.0000
+O3       O     0.68180000  0.71890000  0.94370000  1.0000
+O4       O     0.81820000  0.21890000  0.55630000  1.0000
+O5       O     0.21120000  0.81190000  0.04840000  1.0000
+O6       O     0.28880000  0.31190000  0.45160000  1.0000
+O7       O     0.78880000  0.18810000  0.95160000  1.0000
+O8       O     0.71120000  0.68810000  0.54840000  1.0000
+O9       O     0.59850000  0.96880000  0.23220000  1.0000
+O10      O     0.90150000  0.46880000  0.26780000  1.0000
+O11      O     0.40150000  0.03120000  0.76780000  1.0000
+O12      O     0.09850000  0.53120000  0.73220000  1.0000
+
+loop_
+_atom_site_moment.label
+_atom_site_moment.crystalaxis_x
+_atom_site_moment.crystalaxis_y
+_atom_site_moment.crystalaxis_z
+_atom_site_moment.symmform
+Ca1        0.000000   0.000000  -0.003000 mx,my,mz
+Ca2        0.000000   0.000000   0.001000 mx,my,mz
+Ca3        0.000000   0.000000  -0.003000 mx,my,mz
+Ca4        0.000000   0.000000   0.001000 mx,my,mz
+Mn1        0.000000   0.000000  -4.516000 mx,my,mz
+Mn2        0.000000   0.000000   4.515000 mx,my,mz
+Re1        0.000000   0.000000  -0.590000 mx,my,mz
+Re2        0.000000   0.000000   0.561000 mx,my,mz
+O1         0.000000   0.000000  -0.016000 mx,my,mz
+O2         0.000000   0.000000   0.009000 mx,my,mz
+O3         0.000000   0.000000  -0.016000 mx,my,mz
+O4         0.000000   0.000000   0.009000 mx,my,mz
+O5         0.000000   0.000000  -0.017000 mx,my,mz
+O6         0.000000   0.000000   0.019000 mx,my,mz
+O7         0.000000   0.000000  -0.017000 mx,my,mz
+O8         0.000000   0.000000   0.019000 mx,my,mz
+O9         0.000000   0.000000  -0.005000 mx,my,mz
+O10        0.000000   0.000000   0.005000 mx,my,mz
+O11        0.000000   0.000000  -0.005000 mx,my,mz
+O12        0.000000   0.000000   0.005000 mx,my,mz
