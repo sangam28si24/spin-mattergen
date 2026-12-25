@@ -1,0 +1,40 @@
+# Reverse-diffusion sampler for the spin-augmented model: upstream MatterGen default sampling
+# config + a D3PM ancestral predictor for the spin channel. N / eps_t are overwritten by
+# evaluation/01_generate_mcifs.py (--num-steps).
+sampler_partial:
+  _target_: mattergen_patches.sampler_spin.SpinGuidedPredictorCorrector.from_pl_module
+  N: 1000
+  eps_t: 0.001
+  _partial_: true
+  guidance_scale: 0.0
+  remove_conditioning_fn:
+    _target_: mattergen.property_embeddings.SetUnconditionalEmbeddingType
+  keep_conditioning_fn:
+    _target_: mattergen.property_embeddings.SetConditionalEmbeddingType
+  predictor_partials:
+    pos:
+      _target_: mattergen.diffusion.wrapped.wrapped_predictors_correctors.WrappedAncestralSamplingPredictor
+      _partial_: true
+    cell:
+      _target_: mattergen.common.diffusion.predictors_correctors.LatticeAncestralSamplingPredictor
+      _partial_: true
+    atomic_numbers:
+      _target_: mattergen.diffusion.d3pm.d3pm_predictors_correctors.D3PMAncestralSamplingPredictor
+      predict_x0: true
+      _partial_: true
+    spin_types:                       # <- the only addition w.r.t. upstream
+      _target_: mattergen.diffusion.d3pm.d3pm_predictors_correctors.D3PMAncestralSamplingPredictor
+      predict_x0: true
+      _partial_: true
+  corrector_partials:
+    pos:
+      _target_: mattergen.diffusion.wrapped.wrapped_predictors_correctors.WrappedLangevinCorrector
+      _partial_: true
+      max_step_size: 1.0e6
+      snr: 0.4
+    cell:
+      _target_: mattergen.common.diffusion.predictors_correctors.LatticeLangevinDiffCorrector
+      _partial_: true
+      max_step_size: 1.0e6
+      snr: 0.2
+  n_steps_corrector: 1

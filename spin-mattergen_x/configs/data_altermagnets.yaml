@@ -1,0 +1,51 @@
+# Dataset paths, atom-count limit, Z2-flip augmentation switch and per-source metadata.
+paths:
+  raw_dir: data/raw                  # step 01 output  (data/raw/<S>/*.mcif + meta.csv)
+  external_dir: data/external        # cloned third-party repos
+  interim_dir: data/interim          # step 02 output
+  processed_dir: data/processed      # step 03 output (altermagnets_master.parquet + splits)
+  cache_dir: datasets/cache/altermagnets   # step 04 output: train/ val/ test/ for MatterGen
+
+sources:
+  S1: {name: S1_zhou_wan_htp,     dimensionality: 3D, expected_raw: 392,
+       locators: {arxiv: ["2601.01617"]}}
+  S2: {name: S2_amdb,             dimensionality: 3D, expected_raw: 180,
+       optimade_base: "https://altermagnets.anyterial.se/optimade/amdb",
+       locators: {zenodo: ["19109715"]}}
+  S3: {name: S3_metallic_dwave,   dimensionality: 3D, expected_raw: 157,
+       locators: {arxiv: ["2609.14051"]}}
+  S4: {name: S4_aiida_2d,         dimensionality: 2D, expected_raw: 79,
+       # NOTE: github.com/ARGO-SISSA/AiiDA-altermagnets (from the spec) returned HTTP 404 when checked;
+       # the arXiv paper's data-availability section is used to find the real location.
+       locators: {arxiv: ["2608.02925"]}}
+  S5: {name: S5_cui_unconv_afm,   dimensionality: 3D, expected_raw: 36,
+       # CHECKED: Zenodo 21205959 holds only figure source data (OriginLab .opju files + a workflow table),
+       # no structures or moments. S5 therefore cannot be fetched automatically; see GUIDE.md.
+       locators: {}}
+  S6: {name: S6_matAltMag,        dimensionality: 3D, expected_raw: 27,
+       git_url: "https://github.com/jiwon23213/altermagnet-discovery-data.git"}
+
+standardize:
+  spin_threshold_mub: 0.3            # |m| <= tau -> non-magnetic
+  space_tol: 0.02                    # findspingroup symmetry tolerance (A); raise to ~0.05 for noisy relaxed cells
+  collinear_tol: 0.01                # reject entries whose moments are not collinear (lambda2/lambda1 above this; ~6 degrees)
+  require_altermagnet: true          # keep only structures findspingroup classifies as altermagnets
+  include_dimensionality: ["3D", "2D"]   # set to ["3D"] to drop the S4 monolayers (vacuum cells)
+
+dedup:
+  source_priority: [S5, S2, S1, S3, S4, S6]   # which copy survives a duplicate
+  max_atoms: 32        # raised from MatterGen's pretraining size of 20: at 20 the data pile up at exactly 20 atoms (53% in the audited set)
+                       # and the larger magnetic cells (more magnetic sites) are lost. Measured on S2: <=20 keeps 39%, <=32 68%, <=40 80%.
+                       # (This MatterGen version has no max_atoms setting: the limit is enforced here and by the sampling atom-count histogram.)
+
+split:
+  seed: 42
+  fractions: {train: 0.8, val: 0.1, test: 0.1}
+  group_by: family                   # family = anonymised formula + space group; whole prototype families go to one split, so val/test measure
+                                     # generalisation to NEW prototypes (formula_reduced only keeps identical formulas apart: 80% leakage was measured)
+
+balance:
+  alpha: 0.5                         # training-sample weight = family_size ** -alpha (0 = uniform, 1 = every family equal); written by step 04
+
+augmentation:
+  z2_spin_flip: true                 # 50% global 1<->2 flip on every training sample (train split only)

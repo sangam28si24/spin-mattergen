@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spin-mattergen"
+version = "0.1.0"
+description = "Spin-augmented MatterGen: native joint generation of (lattice, coordinates, species, per-site spin) for altermagnets"
+requires-python = ">=3.12"
+# mattergen and its pinned torch stack are installed separately (see README step 3) so that the
+# right CUDA/CPU torch wheel is chosen; these are the extra libraries this project needs.
+dependencies = [
+  "findspingroup>=0.16.5,<0.17",
+  "pandas",
+  "pyarrow",
+  "pyyaml",
+]
+
+[project.optional-dependencies]
+relax = ["mace-torch"]   # evaluation/02b_mlip_relax.py --model mace   (MatterSim: pip install mattersim, untested)
+mp = ["mp-api"]          # Materials Project matching in evaluation/05_novelty_check.py (needs MP_API_KEY)
+
+[tool.setuptools]
+packages = ["mattergen_patches"]
